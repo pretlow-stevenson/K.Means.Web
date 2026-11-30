@@ -575,6 +575,14 @@ sup {
   margin-bottom: clamp(32px, 5vw, 56px);
 }
 
+.section-intro {
+  max-width: 680px;
+  margin-top: 22px;
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
 .capability-list {
   max-width: 980px;
 }
