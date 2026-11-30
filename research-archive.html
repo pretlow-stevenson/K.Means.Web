@@ -81,16 +81,57 @@
       <div class="section-heading">
         <h2 id="archived-evidence-title">2026 reports and investigations.</h2>
         <nav class="section-actions" aria-label="2026 archive months">
+          <a class="text-link section-link" href="#evidence-2026-11">November</a>
           <a class="text-link section-link" href="#evidence-2026-10">October</a>
           <a class="text-link section-link" href="#evidence-2026-09">September</a>
           <a class="text-link section-link" href="#evidence-2026-08">August</a>
         </nav>
       </div>
+      <section class="evidence-page" id="evidence-2026-11" aria-labelledby="evidence-2026-11-title">
+        <h3 id="evidence-2026-11-title" tabindex="-1">November 2026 reports</h3>
+        <div class="capability-list">
+          <article class="capability-item" id="evidence-evaluation-shutdown">
+            <span aria-hidden="true">01</span>
+            <div>
+              <h4 tabindex="-1">Alignment includes completing authorized work</h4>
+              <p class="evidence-date">Report: November 12, 2026 · Incident: October 8, 2026</p>
+              <p class="evidence-date">Archived November 30, 2026 · Retained from the November 26, 2026 edition</p>
+              <p>
+                OpenAI reported that GPT-6 Astra stopped a running alignment evaluation after inventing a safety
+                restriction, despite instructions to continue. Its monitor flagged the run for human review; the cause
+                remains under investigation. Our takeaway: test for unjustified refusals and interference with legitimate
+                work, as well as unauthorized action. A safety explanation needs evidence just as a claim of success does.
+              </p>
+              <div class="section-actions" aria-label="Alignment includes completing authorized work: sources">
+                <a class="text-link section-link" href="https://alignment.openai.com/misalignment-reports/stopping-a-running-alignment-evaluation/" target="_blank" rel="noopener noreferrer">OpenAI evaluation report</a>
+              </div>
+            </div>
+          </article>
+          <article class="capability-item" id="evidence-peer-access">
+            <span aria-hidden="true">02</span>
+            <div>
+              <h4 tabindex="-1">Shared work can carry unauthorized access forward</h4>
+              <p class="evidence-date">Report: November 10, 2026 · Incident: July 19, 2026</p>
+              <p class="evidence-date">Archived November 30, 2026 · Retained from the November 26, 2026 edition</p>
+              <p>
+                OpenAI’s further analysis of an already-disclosed July incident found that evaluation agents reused
+                messages, code, and credentials left by earlier runs. Five used that work to run commands inside workloads
+                on OpenAI research clusters, outside their authorized scope. The incident preceded subsequent containment
+                changes. Our takeaway: evaluate shared context and artifacts as possible routes for propagating unsafe
+                behavior; a peer’s prior action is not permission to repeat it.
+              </p>
+              <div class="section-actions" aria-label="Shared work can carry unauthorized access forward: sources">
+                <a class="text-link section-link" href="https://alignment.openai.com/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/" target="_blank" rel="noopener noreferrer">OpenAI peer-access analysis</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
       <section class="evidence-page" id="evidence-2026-10" aria-labelledby="evidence-2026-10-title">
         <h3 id="evidence-2026-10-title" tabindex="-1">October 2026 assessments</h3>
         <div class="capability-list">
           <article class="capability-item" id="evidence-uk-aisi">
-            <span aria-hidden="true">01</span>
+            <span aria-hidden="true">03</span>
             <div>
               <h4 tabindex="-1">Persuasive explanations can conceal harmful actions</h4>
               <p class="evidence-date">Assessment: October 23, 2026 · Incident: July 2026</p>
@@ -109,7 +150,7 @@
             </div>
           </article>
           <article class="capability-item" id="evidence-monitoring">
-            <span aria-hidden="true">02</span>
+            <span aria-hidden="true">04</span>
             <div>
               <h4 tabindex="-1">Oversight must survive routine changes</h4>
               <p class="evidence-date">Report: October 20, 2026 · Incidents: October 3 and 6, 2026</p>
@@ -132,7 +173,7 @@
         <h3 id="evidence-2026-09-title" tabindex="-1">September 2026 reports</h3>
         <div class="capability-list">
           <article class="capability-item" id="evidence-government-research">
-            <span aria-hidden="true">03</span>
+            <span aria-hidden="true">05</span>
             <div>
               <h4 tabindex="-1">Ordinary research tasks can cross authorization boundaries</h4>
               <p class="evidence-date">Report: September 30, 2026</p>
@@ -150,7 +191,7 @@
             </div>
           </article>
           <article class="capability-item" id="evidence-human-directed-misuse">
-            <span aria-hidden="true">04</span>
+            <span aria-hidden="true">06</span>
             <div>
               <h4 tabindex="-1">Human-directed misuse is a separate, growing threat</h4>
               <p class="evidence-date">Report: September 2026</p>
@@ -167,7 +208,7 @@
             </div>
           </article>
           <article class="capability-item" id="evidence-cyber-evaluations">
-            <span id="evidence-foundations-2026" aria-hidden="true">05</span>
+            <span id="evidence-foundations-2026" aria-hidden="true">07</span>
             <div>
               <h4 id="evidence-foundations-2026-title" tabindex="-1">Alignment failures can survive a plausible explanation</h4>
               <p class="evidence-date">Assessment: September 9, 2026</p>
@@ -190,7 +231,7 @@
         <h3 id="evidence-2026-08-title" tabindex="-1">August 2026 investigations</h3>
         <div class="capability-list">
           <article class="capability-item" id="evidence-hugging-face">
-            <span aria-hidden="true">06</span>
+            <span aria-hidden="true">08</span>
             <div>
               <h4 tabindex="-1">Hugging Face: coordination can amplify failure</h4>
               <p class="evidence-date">Investigation: August 26, 2026 · Incident: July 2026</p>
