@@ -90,9 +90,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400&amp;family=Inter:wght@400;500;600&amp;display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=polish-2" />
-  <link rel="stylesheet" href="assets/css/home.css?v=airplane-story-2" />
-  <script defer src="assets/js/site-motion.js?v=polish-2"></script>
+  <link rel="stylesheet" href="assets/css/site.css?v=layout-1" />
+  <link rel="stylesheet" href="assets/css/home.css?v=layout-1" />
+  <script defer src="assets/js/site-motion.js?v=layout-1"></script>
   <script defer src="assets/js/home-holiday.js?v=winter-refinements-1"></script>
   <script defer src="assets/js/home-ornaments.js?v=winter-crystals-1"></script>
   <script defer src="assets/js/home-snow.js?v=winter-crystals-1"></script>
@@ -112,12 +112,14 @@
       </div>
       <a href="research.html">Research</a>
       <a href="approach.html">Approach</a>
-      <a href="linguistic-bridge.html">Linguistic Bridge™</a>
-      <div class="nav-dropdown" data-menu="about">
-        <a class="nav-dropdown-link" href="about.html"><span>About</span></a>
-        <div class="nav-menu">
-          <a href="mailto:labs@kmeans.ai">E-mail</a>
-          <a href="https://www.linkedin.com/company/kmeansai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <div class="nav-end">
+        <a href="linguistic-bridge.html">Linguistic Bridge™</a>
+        <div class="nav-dropdown" data-menu="about">
+          <a class="nav-dropdown-link" href="about.html"><span>About</span></a>
+          <div class="nav-menu">
+            <a href="mailto:labs@kmeans.ai">E-mail</a>
+            <a href="https://www.linkedin.com/company/kmeansai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </div>
     </nav>
@@ -159,7 +161,7 @@
       </div>
     </section>
 
-    <section class="origin" id="why-parallax" aria-labelledby="origin-title">
+    <section class="origin split-section" id="why-parallax" aria-labelledby="origin-title">
       <div>
         <p class="eyebrow">Why Parallax™</p>
         <h2 id="origin-title">What comes first when you design an airplane?</h2>
@@ -190,8 +192,8 @@
     </section>
 
     <section class="section product-section" id="symphony" aria-labelledby="symphony-title">
-      <div class="product-layout">
-        <div>
+      <div class="product-layout split-section">
+        <div class="list-heading">
           <p class="eyebrow">Symphony Suite</p>
           <h2 id="symphony-title">From the console to the cloud.</h2>
         </div>
@@ -297,19 +299,21 @@
       </div>
     </section>
 
-    <section class="section bridge-band" aria-labelledby="bridge-title">
+    <section class="section split-section bridge-band" id="linguistic-bridge" aria-labelledby="bridge-title">
       <div class="section-heading">
         <p class="eyebrow">Flagship Protocol</p>
         <h2 id="bridge-title">Linguistic Bridge™ turns isolated model calls into a reasoning fabric.</h2>
+      </div>
+      <div>
         <p>
           Linguistic Bridge™ is our coordination substrate for model-to-model exchange: a shared context space where
           participants can respond to evolving reasoning instead of producing isolated answers for later comparison.
         </p>
+        <a class="text-link section-link" href="linguistic-bridge.html">Explore Linguistic Bridge™</a>
       </div>
-      <a class="text-link section-link" href="linguistic-bridge.html">Explore Linguistic Bridge™</a>
     </section>
 
-    <section class="section" aria-labelledby="research-title">
+    <section class="section split-section" id="research-direction" aria-labelledby="research-title">
       <div class="section-heading">
         <p class="eyebrow">Research Direction</p>
         <h2 id="research-title">Greater capability demands stronger scrutiny.</h2>
@@ -340,14 +344,16 @@
             <p>Parallax™ combines configured confirmation thresholds, scoped access, and reviewable operation records. Teams gain a basis for human review before model output informs consequential action.</p>
           </div>
         </article>
+        <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
       </div>
-      <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
     </section>
 
-    <section class="section home-cta" aria-labelledby="home-cta-title">
-      <div>
+    <section class="section split-section home-cta" id="start-here" aria-labelledby="home-cta-title">
+      <div class="section-heading">
         <p class="eyebrow">Start Here</p>
         <h2 id="home-cta-title">Bring us the hard problem.</h2>
+      </div>
+      <div>
         <p>
           If your team needs to evaluate model alignment, strengthen oversight, or make AI decisions easier to defend,
           bring us the workflow and the boundaries it must respect.

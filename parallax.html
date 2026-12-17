@@ -59,9 +59,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=polish-2" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=mobile-nav-1" />
-  <script defer src="assets/js/site-motion.js?v=polish-2"></script>
+  <link rel="stylesheet" href="assets/css/site.css?v=layout-1" />
+  <link rel="stylesheet" href="assets/css/pages.css?v=layout-1" />
+  <script defer src="assets/js/site-motion.js?v=layout-1"></script>
 </head>
 
 <body>
@@ -78,19 +78,21 @@
       </div>
       <a href="research.html">Research</a>
       <a href="approach.html">Approach</a>
-      <a href="linguistic-bridge.html">Linguistic Bridge™</a>
-      <div class="nav-dropdown" data-menu="about">
-        <a class="nav-dropdown-link" href="about.html"><span>About</span></a>
-        <div class="nav-menu">
-          <a href="mailto:labs@kmeans.ai">E-mail</a>
-          <a href="https://www.linkedin.com/company/kmeansai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <div class="nav-end">
+        <a href="linguistic-bridge.html">Linguistic Bridge™</a>
+        <div class="nav-dropdown" data-menu="about">
+          <a class="nav-dropdown-link" href="about.html"><span>About</span></a>
+          <div class="nav-menu">
+            <a href="mailto:labs@kmeans.ai">E-mail</a>
+            <a href="https://www.linkedin.com/company/kmeansai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
         </div>
       </div>
     </nav>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <section class="page-hero page-hero-with-art page-hero-sketch-layout" aria-labelledby="parallax-title">
+    <section class="page-hero page-hero-with-art" aria-labelledby="parallax-title">
       <div class="page-hero-copy">
         <p class="eyebrow">Symphony Parallax™</p>
         <h1 id="parallax-title">Cloud-scale consensus for multi-model reasoning.</h1>
@@ -139,7 +141,7 @@
       </div>
     </section>
 
-    <section class="section parallax-intelligence-section" aria-labelledby="parallax-intelligence-title">
+    <section class="section wide-section parallax-intelligence-section" aria-labelledby="parallax-intelligence-title">
       <div class="section-heading">
         <p class="eyebrow">Product View</p>
         <h2 id="parallax-intelligence-title">Governed consensus, anywhere.</h2>
@@ -243,7 +245,7 @@
       </div>
     </section>
 
-    <section class="section capability-section" aria-labelledby="modes-title">
+    <section class="section split-section" aria-labelledby="modes-title">
       <div class="section-heading">
         <p class="eyebrow">Execution Modes</p>
         <h2 id="modes-title">Three execution modes for distinct consensus and evaluation needs.</h2>
@@ -292,7 +294,7 @@
       </div>
     </section>
 
-    <section class="section capability-section" aria-labelledby="research-labs-title">
+    <section class="section split-section" aria-labelledby="research-labs-title">
       <div class="section-heading">
         <p class="eyebrow">Alignment Evaluation</p>
         <h2 id="research-labs-title">Test behavior under pressure. Review what changed.</h2>
@@ -369,7 +371,7 @@
       </div>
     </section>
 
-    <section class="section capability-section" aria-labelledby="tenants-title">
+    <section class="section split-section" aria-labelledby="tenants-title">
       <div class="section-heading">
         <p class="eyebrow">Virtual Tenants</p>
         <h2 id="tenants-title">Governed compartments inside one environment.</h2>
@@ -414,15 +416,13 @@
       </div>
     </section>
 
-    <section class="section capability-section" aria-labelledby="trust-title">
+    <section class="section split-section" aria-labelledby="trust-title">
       <div class="section-heading">
         <p class="eyebrow">Operational Trust</p>
         <h2 id="trust-title">Receipts, fingerprints, traces, and governed access.</h2>
-      </div>
-      <div class="parallax-trust-layout">
         <figure class="parallax-fingerprint-visual">
           <picture>
-            <source type="image/webp" srcset="assets/images/parallax-fingerprint-360.webp 360w, assets/images/parallax-fingerprint-720.webp 720w" sizes="(max-width: 560px) 260px, (max-width: 900px) 330px, 28vw" />
+            <source type="image/webp" srcset="assets/images/parallax-fingerprint-360.webp 360w, assets/images/parallax-fingerprint-720.webp 720w" sizes="(max-width: 560px) 200px, 300px" />
             <img
               src="assets/images/parallax-fingerprint.png"
               width="720"
@@ -433,60 +433,60 @@
             />
           </picture>
         </figure>
-        <div class="capability-list">
-          <article class="capability-item">
-            <span>API</span>
-            <div>
-              <h3>Governed access boundary</h3>
-              <p>
-                Clients submit operations, receive processing receipts, and retrieve status and results through scoped interfaces.
-                Ordinary workflows do not require direct access to the underlying infrastructure.
-              </p>
-            </div>
-          </article>
-          <article class="capability-item">
-            <span>WAIT</span>
-            <div>
-              <h3>Durable orchestration with bounded wait</h3>
-              <p>
-                Longer-running consensus workflows return a receipt for progress tracking. Shorter-running work can request
-                a bounded wait window: if the operation completes in time, Parallax™ returns the final response directly;
-                otherwise it falls back to the same receipt and status flow.
-              </p>
-            </div>
-          </article>
-          <article class="capability-item">
-            <span>HASH</span>
-            <div>
-              <h3>Proof-of-processing metadata</h3>
-              <p>
-                Non-sensitive processing fingerprints and receipt records let teams confirm what was handled without making
-                prompt disclosure the default operational artifact.
-              </p>
-            </div>
-          </article>
-          <article class="capability-item">
-            <span>TRACE</span>
-            <div>
-              <h3>Metadata-first trace posture</h3>
-              <p>
-                Parallax™ defaults to metadata-oriented traces such as participant, timing, signal, confidence, and
-                availability data. Customer-approved diagnostics can enable higher-detail capture under restricted policy when
-                deeper review is needed.
-              </p>
-            </div>
-          </article>
-          <article class="capability-item">
-            <span>AUTH</span>
-            <div>
-              <h3>Scoped operation tracking</h3>
-              <p>
-                Access can be limited by governed boundary and ownership, with trace review separated from ordinary result
-                access so review workflows can be governed independently.
-              </p>
-            </div>
-          </article>
-        </div>
+      </div>
+      <div class="capability-list">
+        <article class="capability-item">
+          <span>API</span>
+          <div>
+            <h3>Governed access boundary</h3>
+            <p>
+              Clients submit operations, receive processing receipts, and retrieve status and results through scoped interfaces.
+              Ordinary workflows do not require direct access to the underlying infrastructure.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>WAIT</span>
+          <div>
+            <h3>Durable orchestration with bounded wait</h3>
+            <p>
+              Longer-running consensus workflows return a receipt for progress tracking. Shorter-running work can request
+              a bounded wait window: if the operation completes in time, Parallax™ returns the final response directly;
+              otherwise it falls back to the same receipt and status flow.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>HASH</span>
+          <div>
+            <h3>Proof-of-processing metadata</h3>
+            <p>
+              Non-sensitive processing fingerprints and receipt records let teams confirm what was handled without making
+              prompt disclosure the default operational artifact.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>TRACE</span>
+          <div>
+            <h3>Metadata-first trace posture</h3>
+            <p>
+              Parallax™ defaults to metadata-oriented traces such as participant, timing, signal, confidence, and
+              availability data. Customer-approved diagnostics can enable higher-detail capture under restricted policy when
+              deeper review is needed.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>AUTH</span>
+          <div>
+            <h3>Scoped operation tracking</h3>
+            <p>
+              Access can be limited by governed boundary and ownership, with trace review separated from ordinary result
+              access so review workflows can be governed independently.
+            </p>
+          </div>
+        </article>
       </div>
     </section>
 

@@ -15,25 +15,15 @@
       return;
     }
 
-    const closeDropdown = (dropdown, returnFocus = false) => {
-      const toggle = dropdown.querySelector('.nav-menu-toggle');
-
-      dropdown.classList.remove('is-open');
-      toggle?.setAttribute('aria-expanded', 'false');
-      if (toggle) {
-        const label = toggle.dataset.menuLabel || 'submenu';
-        toggle.setAttribute('aria-label', `Open ${label}`);
-      }
-
-      if (returnFocus) {
-        toggle?.focus();
-      }
+    const setDropdown = (dropdown, open) => {
+      dropdown.classList.toggle('is-open', open);
+      dropdown.querySelector('.nav-menu-toggle')?.setAttribute('aria-expanded', String(open));
     };
 
     const closeOtherDropdowns = (activeDropdown) => {
       dropdowns.forEach((dropdown) => {
         if (dropdown !== activeDropdown) {
-          closeDropdown(dropdown);
+          setDropdown(dropdown, false);
         }
       });
     };
@@ -53,42 +43,50 @@
       menu.id = menuId;
       toggle.className = 'nav-menu-toggle';
       toggle.type = 'button';
-      toggle.dataset.menuLabel = label;
-      toggle.setAttribute('aria-label', `Open ${label}`);
+      toggle.setAttribute('aria-label', label);
       toggle.setAttribute('aria-controls', menuId);
       toggle.setAttribute('aria-expanded', 'false');
-      toggle.setAttribute('aria-haspopup', 'true');
       dropdown.classList.add('has-menu-toggle');
       link.insertAdjacentElement('afterend', toggle);
 
-      toggle.addEventListener('click', () => {
-        const isOpening = !dropdown.classList.contains('is-open');
-        closeOtherDropdowns(dropdown);
-        dropdown.classList.toggle('is-open', isOpening);
-        toggle.setAttribute('aria-expanded', String(isOpening));
-        toggle.setAttribute('aria-label', `${isOpening ? 'Close' : 'Open'} ${label}`);
+      // Mouse hover previews the menu. A click pins it, while touch uses only the toggle.
+      let preview = false;
+      dropdown.addEventListener('pointerenter', (event) => {
+        if (event.pointerType !== 'mouse' || dropdowns.some((item) => item.classList.contains('is-open'))) return;
+        preview = true;
+        setDropdown(dropdown, true);
       });
 
-      dropdown.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape' && dropdown.classList.contains('is-open')) {
-          event.preventDefault();
-          closeDropdown(dropdown, true);
-        }
+      dropdown.addEventListener('pointerleave', () => {
+        if (preview && !menu.contains(document.activeElement)) setDropdown(dropdown, false);
+        preview = false;
+      });
+
+      toggle.addEventListener('click', (event) => {
+        const isOpening = (preview && event.detail > 0) || !dropdown.classList.contains('is-open');
+        preview = false;
+        closeOtherDropdowns(dropdown);
+        setDropdown(dropdown, isOpening);
       });
 
       dropdown.addEventListener('focusout', (event) => {
         if (!dropdown.contains(event.relatedTarget)) {
-          closeDropdown(dropdown);
+          setDropdown(dropdown, false);
         }
       });
     });
 
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      const open = dropdowns.find((dropdown) => dropdown.classList.contains('is-open'));
+      if (!open) return;
+      event.preventDefault();
+      if (open.contains(document.activeElement)) open.querySelector('.nav-menu-toggle')?.focus();
+      setDropdown(open, false);
+    });
+
     document.addEventListener('pointerdown', (event) => {
-      dropdowns.forEach((dropdown) => {
-        if (!dropdown.contains(event.target)) {
-          closeDropdown(dropdown);
-        }
-      });
+      closeOtherDropdowns(event.target.closest('.nav-dropdown'));
     });
   };
 

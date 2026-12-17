@@ -7,6 +7,7 @@
 :root {
   --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   --font-serif: "Bodoni Moda", Georgia, serif;
+  --page-gutter: clamp(20px, 5vw, 72px);
   --focus-ring: rgba(0, 0, 0, 0.82);
 }
 
@@ -54,6 +55,7 @@ main:focus {
 h1,
 h2,
 h3 {
+  overflow-wrap: anywhere;
   text-wrap: balance;
 }
 
@@ -68,8 +70,66 @@ li {
   scroll-margin-top: 92px;
 }
 
+a {
+  color: inherit;
+}
+
+.eyebrow {
+  margin-bottom: 16px;
+  color: rgba(0, 0, 0, 0.58);
+  font-size: 11px;
+  font-weight: 600;
+}
+
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  width: 100%;
+  padding: 18px var(--page-gutter);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.025);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  background: rgba(247, 247, 245, 0.86);
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+}
+
+.brand-mark,
+.site-nav a,
+.eyebrow,
+.button,
+.text-link {
+  text-transform: uppercase;
+  text-decoration: none;
+  letter-spacing: 0.18em;
+}
+
+.brand-mark {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: clamp(14px, 3vw, 32px);
+}
+
+.site-nav a {
+  color: rgba(0, 0, 0, 0.55);
+  font-size: 11px;
+  transition: color 0.2s ease;
+}
+
+.site-nav a:hover,
+.site-nav a:focus-visible,
+.site-nav a[aria-current="page"] {
+  color: #000;
 }
 
 .button {
@@ -78,6 +138,9 @@ li {
 
 .text-link {
   position: relative;
+  color: rgba(0, 0, 0, 0.56);
+  font-size: 11px;
+  font-weight: 600;
   display: inline-flex;
   align-items: center;
   width: fit-content;
@@ -110,6 +173,112 @@ li {
 .text-link:focus-visible::after {
   opacity: 0.78;
   transform: scaleX(1);
+}
+
+.section {
+  padding: clamp(58px, 8vw, 104px) var(--page-gutter);
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.section h2 {
+  font-size: clamp(30px, 4.1vw, 52px);
+  line-height: 1.08;
+}
+
+.section-heading {
+  max-width: 820px;
+}
+
+.section-intro {
+  max-width: 720px;
+  margin-top: 22px;
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* Pair a heading and optional introduction with prose or a list. */
+.split-section {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.78fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+
+.split-section > .capability-list {
+  max-width: 760px;
+}
+
+.capability-list {
+  container-type: inline-size;
+  display: grid;
+  grid-template-columns: minmax(24px, max-content) minmax(0, 1fr);
+  gap: clamp(28px, 3vw, 40px) 18px;
+}
+
+/* Size the label column to the longest label in this list, including words like ARBITRATE. */
+.capability-item {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: max-content minmax(0, 1fr);
+  grid-template-columns: subgrid;
+  column-gap: 18px;
+}
+
+.capability-item > span {
+  color: rgba(0, 0, 0, 0.58);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+}
+
+.capability-item h3 {
+  margin-bottom: 10px;
+  color: #111;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.capability-item p {
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.capability-list > .section-link {
+  grid-column: 2;
+  margin-top: 0;
+  text-wrap: balance;
+}
+
+@media (max-width: 760px), (orientation: landscape) and (max-height: 560px) and (hover: none) and (pointer: coarse) {
+  .split-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+
+/* Keep short headings in view as readers work through a long list. */
+@media screen and (min-width: 761px) and (min-height: 650px) {
+  .list-heading {
+    position: sticky;
+    top: 100px;
+  }
+}
+
+/* A split list on a tablet can have less room than a stacked list on a phone. */
+@container (max-width: 460px) {
+  .capability-item {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 10px;
+  }
+
+  .capability-list > .section-link {
+    grid-column: 1 / -1;
+  }
 }
 
 .motion-reveal,
@@ -211,13 +380,21 @@ li {
   transform: translateY(0);
 }
 
+/* Wrap the last two links together so About always has room to open to its left. */
+.nav-end {
+  display: flex;
+  align-items: center;
+  gap: inherit;
+}
+
 .nav-dropdown {
   position: relative;
   display: inline-flex;
   align-items: center;
 }
 
-.nav-dropdown::after {
+.nav-dropdown.is-open::after,
+.nav-dropdown:not(.has-menu-toggle):hover::after {
   position: absolute;
   top: 100%;
   left: 0;
@@ -305,6 +482,8 @@ li {
 
 .site-header .site-nav > a:hover,
 .site-header .site-nav > a:focus-visible,
+.site-header .nav-end > a:hover,
+.site-header .nav-end > a:focus-visible,
 .site-header .site-nav .nav-dropdown-link:hover span,
 .site-header .site-nav .nav-dropdown-link:focus-visible span,
 .site-header .site-nav .nav-dropdown:hover .nav-dropdown-link span,
@@ -324,19 +503,21 @@ li {
   padding: 8px;
   border: 1px solid rgba(0, 0, 0, 0.14);
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.96);
+  background: #fff;
   box-shadow: 0 18px 42px rgba(0, 0, 0, 0.1);
   opacity: 0;
+  visibility: hidden;
   pointer-events: none;
   transform: translateY(-6px) scale(0.98);
   transform-origin: top right;
   transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.nav-dropdown:hover .nav-menu,
+.nav-dropdown:not(.has-menu-toggle):hover .nav-menu,
 .nav-dropdown:not(.has-menu-toggle):focus-within .nav-menu,
 .nav-dropdown.is-open .nav-menu {
   opacity: 1;
+  visibility: visible;
   pointer-events: auto;
   transform: translateY(0) scale(1);
 }
@@ -363,7 +544,7 @@ li {
     transform 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
-.nav-dropdown:hover .nav-menu a,
+.nav-dropdown:not(.has-menu-toggle):hover .nav-menu a,
 .nav-dropdown:not(.has-menu-toggle):focus-within .nav-menu a,
 .nav-dropdown.is-open .nav-menu a {
   opacity: 1;
@@ -386,14 +567,134 @@ li {
   color: #000;
 }
 
+.site-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: flex-start;
+  gap: 18px 32px;
+  padding: 34px var(--page-gutter);
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.site-footer strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+}
+
+.site-footer p {
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-links a {
+  color: rgba(0, 0, 0, 0.62);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.footer-image-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  overflow: hidden;
+  opacity: 0.62;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.footer-image-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 57%;
+  filter: grayscale(1) contrast(1.12) brightness(1.14);
+  mix-blend-mode: multiply;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+  color: #000;
+}
+
+.footer-image-link:hover,
+.footer-image-link:focus-visible {
+  opacity: 0.86;
+  transform: translateY(-1px);
+}
+
+.site-footer .footer-copyright {
+  grid-column: 1 / -1;
+  color: rgba(0, 0, 0, 0.58);
+  font-size: 12px;
+  text-align: center;
+}
+
 @media (max-width: 900px) {
-  .nav-menu {
+  .list-heading {
+    top: 140px;
+  }
+
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .site-nav {
+    flex-wrap: wrap;
+    max-width: 100%;
+    gap: 12px 18px;
+  }
+
+  .nav-dropdown[data-menu="symphony"] .nav-menu {
+    transform-origin: top left;
     right: auto;
     left: 0;
   }
 }
 
+@media (min-width: 561px) and (max-width: 900px) {
+  /* Direct heading links also need clearance when navigation wraps to two rows. */
+  main h2[id] {
+    scroll-margin-top: 92px;
+  }
+}
+
+@media (max-width: 760px) {
+  .site-footer {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 560px) {
+  .site-header {
+    /* Preserve z-index above animated content without making the mobile header sticky. */
+    position: relative;
+    gap: 8px;
+    padding-top: 14px;
+    padding-bottom: 12px;
+  }
+
+  .site-nav {
+    gap: 4px 14px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .site-nav a {
+    font-size: 10px;
+  }
+
   .brand-mark {
     display: inline-flex;
     align-items: center;
@@ -401,6 +702,7 @@ li {
   }
 
   .site-nav > a,
+  .nav-end > a,
   .site-nav .nav-dropdown-link {
     display: inline-flex;
     align-items: center;
@@ -419,11 +721,6 @@ li {
 
   .nav-menu {
     min-width: min(220px, calc(100vw - 40px));
-  }
-
-  .site-nav .nav-dropdown:last-child .nav-menu {
-    right: 0;
-    left: auto;
   }
 
   .text-link {
