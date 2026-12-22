@@ -140,11 +140,11 @@
         <article class="capability-item">
           <span>05</span>
           <div>
-            <h3>Score confidence</h3>
+            <h3>Check what the evidence supports</h3>
             <p>
-              Assess convergence, disagreement, and reasoning quality, then examine the result against human-reviewed
-              expectations. Model-generated confidence supports triage; agreement alone does not establish correctness,
-              alignment, or authorization for a downstream action.
+              A model can be certain about a detail the evidence never established. Check the answer against
+              cases people have reviewed. Look for errors the models share and objections that would change
+              the conclusion.
             </p>
           </div>
         </article>
@@ -154,82 +154,84 @@
     <section class="section split-section" aria-labelledby="parallax-operations-title">
       <div class="section-heading list-heading">
         <p class="eyebrow">Parallax™ In Operation</p>
-        <h2 id="parallax-operations-title">The operating loop becomes governed cloud infrastructure.</h2>
+        <h2 id="parallax-operations-title">What would make you hold back an answer?</h2>
       </div>
       <div class="capability-list">
         <article class="capability-item">
-          <span>DEBATE</span>
+          <span>PLAN</span>
           <div>
-            <h3>Deliberate through the selected mode</h3>
+            <h3>Set the conditions before the run</h3>
             <p>
-              Sequential Bridge is the full shared-context path for deliberative work. One-shot modes support faster
-              synthesis or independent confirmation when the task benefits from breadth but does not require model-to-model
-              exchange. Each path runs over a configured participant group, so the operating loop can use the model mix the
-              problem actually requires.
+              Suppose an application needs to know whether an outage began after a deployment. Define
+              what would establish the timing, supply the relevant records, and choose when a person
+              must review the finding. Preview the plan for a text request before calling any models.
             </p>
           </div>
         </article>
         <article class="capability-item">
-          <span>CAPTURE</span>
+          <span>MODE</span>
           <div>
-            <h3>Capture without overexposure</h3>
+            <h3>Choose when the models can compare notes</h3>
             <p>
-              Submitted operations can be correlated through non-sensitive processing fingerprints and trace summaries without
-              making sensitive prompt or response content the default record. Virtual tenant policies can further tailor capture
-              behavior by team, program, environment, or operational domain.
+              Sequential Bridge lets one model question another’s reading of the log. To find out whether
+              each model would catch a discrepancy on its own, start with independent responses in
+              One-Shot Confirmation.
             </p>
           </div>
         </article>
         <article class="capability-item">
-          <span>ARBITRATE</span>
+          <span>CHECK</span>
           <div>
-            <h3>Arbitrate through an integrator</h3>
+            <h3>Count the answers that support the finding</h3>
             <p>
-              Independent models contribute analysis from different angles; an integrator layer synthesizes or confirms the
-              result so the final answer is not a vote or a simple aggregation of provider outputs.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
-          <span>SCORE</span>
-          <div>
-            <h3>Score and stop when consensus is weak</h3>
-            <p>
-              One-Shot Confirmation stops results the integrator marks low-confidence when assessing the configured
-              consensus threshold. This makes weak agreement visible. Passing that check still requires application-specific
-              validation and any human approval needed before consequential action.
+              In One-Shot Confirmation, the integrator identifies which replies support the proposal.
+              Parallax™ stops the run if support falls below your threshold. A completion signal alone
+              contributes no support. Confidence is a separate judgment.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>REVIEW</span>
           <div>
-            <h3>Review runtime behavior</h3>
+            <h3>Ask which entry establishes the time</h3>
             <p>
-              Status, permitted traces, and configuration history help teams inspect behavior after processing and compare
-              evaluation runs over time. When investigating an incident, corroborate model statements with separately
-              collected application and security logs.
+              Add Evidence-Based Verification to require a citation for each supported criterion. Parallax™
+              checks that the citation points to a passage you supplied. Whether that passage describes
+              the first failed request or just the first customer complaint still takes judgment.
             </p>
           </div>
         </article>
+        <article class="capability-item">
+          <span>RESULT</span>
+          <div>
+            <h3>Check what the application received</h3>
+            <p>
+              Only an eligible review releases the proposed answer and any requested fields. When
+              Parallax™ withholds the answer or calls for human review, the assessment explains why.
+              A missing or invalid review can stop the run entirely. The application still enforces
+              its own checks and permissions.
+            </p>
+          </div>
+        </article>
+        <a class="text-link section-link" href="parallax.html#review-title">Compare the three review outcomes</a>
       </div>
     </section>
 
     <section class="section split-section" aria-labelledby="arbiter-title">
       <div>
-        <p class="eyebrow">Neutral Arbiter</p>
-        <h2 id="arbiter-title">Arbitration separates consensus from aggregation.</h2>
+        <p class="eyebrow">Independent Review</p>
+        <h2 id="arbiter-title">Who checks the integrator?</h2>
       </div>
       <div class="text-stack">
         <p>
-          Most multi-model systems stop at routing, orchestration, or ensemble aggregation. K MEANS AI treats the shared
-          context and arbiter as first-class layers: models deliberate in a common workspace, the arbiter integrates the
-          result, and the final output carries a clearer basis for convergence, defensibility, and confidence.
+          The model that brings the responses together can miss the same detail as every other
+          participant. An optional review gives the team a fresh reading of the proposal against
+          its criteria, including objections from a single model.
         </p>
         <p>
-          In enterprise settings, arbiters can reflect risk sensitivity, compliance posture, domain expertise, or proprietary
-          operating standards. The long-term vision is an arbiter layer trusted enough to become standard
-          infrastructure for high-stakes AI workflows.
+          Parallax™ uses a different configured integrator model for review when one is available.
+          Otherwise, it uses the same model with fresh context and reports that limitation. Compare the finding
+          with the original records before acting on it.
         </p>
       </div>
     </section>

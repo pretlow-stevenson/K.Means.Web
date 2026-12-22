@@ -574,7 +574,7 @@ sup {
 .parallax-surface-list span {
   display: block;
   margin-bottom: 12px;
-  color: rgba(0, 0, 0, 0.42);
+  color: rgba(0, 0, 0, 0.58);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -607,7 +607,7 @@ sup {
 .parallax-throughput-label {
   display: block;
   margin-bottom: 10px;
-  color: rgba(0, 0, 0, 0.46);
+  color: rgba(0, 0, 0, 0.58);
   font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -647,7 +647,7 @@ sup {
 
 .parallax-throughput-stats dt {
   margin-bottom: 8px;
-  color: rgba(0, 0, 0, 0.46);
+  color: rgba(0, 0, 0, 0.58);
   font-size: 10px;
   font-weight: 600;
   letter-spacing: 0.16em;
@@ -801,6 +801,11 @@ sup {
   .recording-actions {
     align-items: flex-start;
     flex-direction: column;
+  }
+
+  /* Keep the benchmark link clear of the two-row tablet navigation. */
+  .parallax-throughput-label {
+    scroll-margin-top: 92px;
   }
 
   .parallax-proof-badges,

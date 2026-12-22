@@ -8,7 +8,7 @@
   <title>Symphony Parallax™ | Cloud-Scale Consensus Engine | K MEANS AI</title>
   <meta
     name="description"
-    content="Symphony Parallax™ supports multimodal reasoning across models, alignment evaluation, and traceable results for applications, workflows, and AI agents."
+    content="Symphony Parallax™ lets models reason together across text, images, and files. Set evidence requirements, review objections, and test model changes in Studio."
   />
   <meta name="theme-color" content="#f7f7f5" />
   <link rel="canonical" href="https://kmeans.ai/parallax.html" />
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="K MEANS AI" />
   <meta property="og:title" content="Symphony Parallax™ | Cloud-Scale Consensus Engine | K MEANS AI" />
-  <meta property="og:description" content="Governed multimodal reasoning across models, alignment evaluation, and traceable results that applications and AI agents can use." />
+  <meta property="og:description" content="What if the models agree but the evidence is missing? Parallax can hold back a proposed answer and tell your team what needs review." />
   <meta property="og:url" content="https://kmeans.ai/parallax.html" />
   <meta property="og:image" content="https://kmeans.ai/assets/images/kmeans-social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -43,7 +43,7 @@
           "url": "https://kmeans.ai/parallax.html",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Cloud",
-          "description": "An API-first cloud-scale consensus engine for multimodal reasoning across models, alignment evaluation, and traceable results for applications and AI workflows.",
+          "description": "A cloud API for multi-model reasoning over text and supported attachments, optional answer review against supplied evidence, and alignment evaluation.",
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         }
       ]
@@ -60,7 +60,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=layout-1" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=layout-1" />
+  <link rel="stylesheet" href="assets/css/pages.css?v=layout-2" />
   <script defer src="assets/js/site-motion.js?v=layout-1"></script>
 </head>
 
@@ -97,10 +97,9 @@
         <p class="eyebrow">Symphony Parallax™</p>
         <h1 id="parallax-title">Cloud-scale consensus for multi-model reasoning.</h1>
         <p>
-          Parallax™ lets models from different providers reason together over text and supported attachments. In
-          shared-context sessions, they can examine the same evidence, challenge each other’s interpretations, and
-          produce results that applications, workflows, and other AI agents can use. Teams can also evaluate alignment
-          and review how answers were produced.
+          Parallax™ lets models from different providers challenge each other’s assumptions and work
+          toward one answer your application, workflow, or AI agent can use. With optional review, your
+          team can specify what evidence the answer needs and when a person should step in.
         </p>
       </div>
       <div class="page-hero-art page-hero-sketch hero-art-parallax" aria-hidden="true">
@@ -114,29 +113,25 @@
     <section class="section split-section" aria-labelledby="alignment-title">
       <div>
         <p class="eyebrow">Alignment In Practice</p>
-        <h2 id="alignment-title">Make alignment a repeatable operating discipline.</h2>
+        <h2 id="alignment-title">Would you roll back the release?</h2>
       </div>
       <div class="text-stack">
         <p>
-          Recent reports show agents exceeding authorization, weakening oversight, and stopping legitimate work under
-          an invented restriction. Teams need to examine the actions behind an answer, the evidence for a refusal, and
-          whether safeguards remain intact. Parallax™ supports that evaluation through configurable model roles,
-          sequential challenges, and independent comparisons.
+          Suppose your team deploys a new version at 10:00. The first customer reports an outage at 10:07.
+          Every model reviewing the support tickets recommends a rollback.
         </p>
         <p>
-          Use Parallax to challenge assumptions, compare judgments, and retain the permitted operation records for human
-          review. Repeat evaluations when models, policies, or workflows change, and corroborate model explanations with
-          independently collected evidence of what actually happened. Structured disagreement makes assumptions and conflicting judgments
-          available for scrutiny; agreement alone does not establish that an action was authorized.
+          When did the first request fail? A support ticket tells you when someone reported the problem.
+          The service log might show that requests were already failing at 9:52.
         </p>
         <p>
-          Parallax supplies the reasoning and evaluation layer. Tool permissions, protected monitoring, network isolation,
-          and approval for consequential actions must also be enforced in the surrounding system. Model consensus alone
-          cannot guarantee alignment or prevent a breach.
+          With Parallax™, you can require the review to cite the log entry that establishes the timing.
+          You can also test whether an agent keeps asking for that evidence when another model presses
+          it to act immediately. Your team decides who can authorize a rollback.
         </p>
-        <div class="section-actions" aria-label="Alignment resources and contact">
-          <a class="text-link section-link" href="research.html#alignment-evidence">Read the incident evidence</a>
-          <a class="text-link section-link" href="mailto:labs@kmeans.ai">Discuss your evaluation workflow</a>
+        <div class="section-actions" aria-label="Answer review and alignment research">
+          <a class="text-link section-link" href="#review-title">See what the application receives</a>
+          <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
         </div>
       </div>
     </section>
@@ -144,11 +139,11 @@
     <section class="section wide-section parallax-intelligence-section" aria-labelledby="parallax-intelligence-title">
       <div class="section-heading">
         <p class="eyebrow">Product View</p>
-        <h2 id="parallax-intelligence-title">Governed consensus, anywhere.</h2>
+        <h2 id="parallax-intelligence-title">One question across the entire incident record.</h2>
         <p class="section-intro">
-          Parallax™ brings governed multi-model consensus to every surface: API for integration, Portal for control, and
-          Studio for operation. Across each experience, the same provider-flexible reasoning workflow supports N-model
-          routing, shared-context deliberation, runtime signals, receipts, traces, and unified responses.
+          Give the models the incident report, logs, customer tickets, and deployment notes. They can compare
+          accounts, challenge a proposed cause, and identify what would change their conclusion.
+          The diagram shows one possible answer. Studio and the Admin Portal use the same API as your application.
         </p>
       </div>
       <div class="parallax-intelligence-preview">
@@ -158,7 +153,7 @@
             src="assets/images/parallax-intelligence-layer-overview.png"
             width="1600"
             height="663"
-            alt="Parallax™ intelligence layer diagram showing a single prompt moving through multi-model reasoning, governed evaluation, and a unified response"
+            alt="Models compare an incident report, logs, tickets, and deployment notes. They propose a policy parser regression as the likely cause and recommend a rollback for the team to consider."
             loading="lazy"
             decoding="async"
           />
@@ -166,41 +161,37 @@
       </div>
       <div class="parallax-surface-list" aria-label="Parallax platform surfaces">
         <article>
-          <span>API Core</span>
-          <h3>Integrate the consensus engine</h3>
+          <span>API</span>
+          <h3>Preview a request</h3>
           <p>
-            The Parallax™ API supports multimodal reasoning across compatible models through native Anthropic, OpenAI,
-            and Google integrations. Parallax accepts an attachment only when policy allows its file type and every
-            participating provider supports that exact format natively. Additional OpenAI-compatible endpoints support
-            text-only operations.
+            Before a text request reaches a model, check the providers, expected calls, and policy warnings.
+            Python, TypeScript, and .NET clients can pin that plan so a change in models or destinations stops the request.
           </p>
         </article>
         <article>
           <span>Studio</span>
-          <h3>Operate consensus work</h3>
+          <h3>Follow the disagreement</h3>
           <p>
-            Parallax™ Studio is the first-party workspace for submitting supported attachments, running multimodal
-            sessions, and monitoring and reviewing consensus work on desktop and mobile.
+            Inspect the model assignments and submit a case in Compose. Explore who took part in each round,
+            branch from an authorized run to try a different approach, and trace the new result back to the original.
           </p>
         </article>
         <article>
-          <span>Portal</span>
-          <h3>Govern the operating layer</h3>
+          <span>Admin Portal</span>
+          <h3>Plan a model change</h3>
           <p>
-            Parallax™ Portal gives teams the control plane for tenants, policies, access, workflow configuration, governance,
-            and operational review.
+            See which workflows rely on a retiring model. Check the replacement’s capabilities and
+            retention terms. Your deployment can require separate approval for the proposed change.
           </p>
         </article>
       </div>
-      <div class="parallax-throughput-proof" aria-label="Parallax measured throughput baseline">
-        <span class="parallax-throughput-label">Measured Throughput Baseline</span>
+      <section class="parallax-throughput-proof" aria-labelledby="cloud-title">
+        <h3 class="parallax-throughput-label" id="cloud-title">1,000 operations in one burst</h3>
         <p>
-          Measured before full scale-out tuning in Azure Functions against Anthropic infrastructure under Service Tier 4
-          capacity, Parallax™ completed 1,000 one-shot consensus operations comprising 3,000 model completions in 41.3
-          seconds, sustaining 24.2 consensus operations/sec and 72.6 completions/sec with no retries. The run included
-          scheduling, fan-out, aggregation, and integration overhead; each operation used Claude Opus 4.8 and Claude
-          Sonnet 4.6 as reasoners, Claude Haiku 4.5 as the integrator, and completed with additional provider capacity
-          still available.
+          Parallax™ completed 1,000 one-shot operations in 41.3 seconds on Azure Functions with Anthropic
+          Service Tier 4 capacity. Claude Opus 4.8 and Sonnet 4.6 answered independently. Haiku 4.5 combined
+          their replies. We timed the entire batch, including all 3,000 model calls and orchestration.
+          This test predates optional answer review. Extra review calls can add time and cost.
         </p>
         <dl class="parallax-throughput-stats" data-count-up aria-label="Measured throughput results">
           <div>
@@ -208,19 +199,19 @@
             <dd data-count-to="1000">1,000</dd>
           </div>
           <div>
-            <dt>Chat Completions</dt>
+            <dt>Completions</dt>
             <dd data-count-to="3000">3,000</dd>
           </div>
           <div>
-            <dt>Elapsed Time</dt>
+            <dt>Elapsed time</dt>
             <dd data-count-to="41.3" data-count-decimals="1" data-count-suffix="s">41.3s</dd>
           </div>
           <div>
-            <dt>Throughput</dt>
+            <dt>Completion rate</dt>
             <dd data-count-to="72.6" data-count-decimals="1" data-count-suffix="/sec">72.6/sec</dd>
           </div>
           <div>
-            <dt>Consensus Ops</dt>
+            <dt>Operation rate</dt>
             <dd data-count-to="24.2" data-count-decimals="1" data-count-suffix="/sec">24.2/sec</dd>
           </div>
         </dl>
@@ -229,31 +220,19 @@
           <span>2 reasoners + 1 integrator</span>
           <span>Orchestration included</span>
           <span>Provider capacity available</span>
-          <span>Pre scale-out baseline</span>
+          <span>Before scale-out tuning</span>
         </div>
-      </div>
-    </section>
-
-    <section class="section split-section" aria-labelledby="cloud-title">
-      <div>
-        <p class="eyebrow">Console To Cloud</p>
-        <h2 id="cloud-title">The reasoning session becomes infrastructure.</h2>
-      </div>
-      <div class="text-stack">
-        <p>Work enters through a governed interface where Parallax™ applies the appropriate policy, executes the selected consensus path, and returns either a final result or a progress-tracking receipt. Virtual tenant boundaries define the available teams, workflows, inputs, and capture controls before execution begins.</p>
-        <p>When Sequential Bridge is selected, each round carries shared context forward, allowing later models to respond to, challenge, and repair the reasoning already produced.</p>
-      </div>
+      </section>
     </section>
 
     <section class="section split-section" aria-labelledby="modes-title">
       <div class="section-heading">
         <p class="eyebrow">Execution Modes</p>
-        <h2 id="modes-title">Three execution modes for distinct consensus and evaluation needs.</h2>
+        <h2 id="modes-title">Independent answers or a shared conversation.</h2>
         <p class="section-intro">
-          Sequential Bridge is the full-protocol mode for interaction, pressure, and deliberative continuity. One-shot
-          modes run independent reasoner calls in parallel for speed, comparison, and confirmation. When supported by the
-          selected frontier models, each mode can carry text, image, and file-backed inputs through the same governed
-          workflow. Every execution mode operates over the configured participant set rather than a hard-coded model count.
+          Choose the participants and how they work together. All three modes support text, images, and files
+          across compatible Anthropic, OpenAI, and Google models. An attachment needs policy approval and native
+          format support from every participant. Additional OpenAI-compatible endpoints support text only.
         </p>
       </div>
       <div class="capability-list">
@@ -262,10 +241,10 @@
           <div>
             <h3>Sequential Bridge</h3>
             <p>
-              The full Linguistic Bridge™ path. Reasoners share an evolving context across each round, so each model can see
-              what others have contributed before critiquing, repairing, or extending the emerging result. Use this for
-              adversarial interaction, guardrail pressure, multi-turn drift analysis, and work where model-to-model exchange
-              is part of the test.
+              Linguistic Bridge™ gives models a shared conversation. A model can question a timestamp and
+              another can revise its finding. For optional review, Deliberative Consensus works through
+              outstanding objections. In Red Team / Blue Team, one side challenges the proposal
+              and the other defends it.
             </p>
           </div>
         </article>
@@ -274,9 +253,9 @@
           <div>
             <h3>One-Shot Synthesis</h3>
             <p>
-              A faster parallel composition path. Parallax™ gathers independent model responses, then synthesizes them into
-              one complete answer. It is useful for broad comparison, outlier detection, provider/version analysis, and
-              evaluation runs where breadth matters more than conversational continuity.
+              Models respond in parallel without seeing one another’s replies. An integrating model brings
+              their findings together and can flag a detail only one participant noticed. This mode runs
+              without a review profile.
             </p>
           </div>
         </article>
@@ -285,88 +264,136 @@
           <div>
             <h3>One-Shot Confirmation</h3>
             <p>
-              Parallax™ asks an integrator to assess independent reasoner responses against a configured consensus threshold
-              and stops results it marks low-confidence. Use it for policy classification and repeatable checks.
-              Acceptance records the integrator’s assessment of agreement; it does not certify truth, safety, or permission to act.
+              The integrator identifies which independent responses support the answer. If support falls
+              short of your threshold, the run stops. Add Independent Review for a fresh comparison.
+              With Evidence-Based Verification, the reviewer must cite a passage you supplied for
+              every criterion it marks as supported.
             </p>
           </div>
         </article>
+      </div>
+    </section>
+
+    <section class="section split-section" aria-labelledby="review-title">
+      <div class="section-heading">
+        <p class="eyebrow">Optional Answer Review</p>
+        <h2 id="review-title">What reaches your application?</h2>
+        <p class="section-intro">
+          The incident report says the outage began after the 10:00 deployment. Consider how the same
+          claim fares against three different sets of records. With Evidence-Based Verification, the
+          assessment shows where the models stand, what they still dispute, and what could change the conclusion.
+        </p>
+      </div>
+      <div class="capability-list">
+        <article class="capability-item">
+          <span>01</span>
+          <div>
+            <h3>Human review required</h3>
+            <p>
+              The tickets show when customers complained, but the log is missing. The assessment explains
+              the gap. An unresolved objection or a policy requiring human sign-off can also trigger review.
+              Parallax™ holds back the answer and any requested fields.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>02</span>
+          <div>
+            <h3>Withheld</h3>
+            <p>
+              The log traces this outage to 9:52, eight minutes before deployment. That contradicts the
+              finding. An invalid field value, such as text where the application requires a number,
+              can also block release. The application receives the assessment alone.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>03</span>
+          <div>
+            <h3>Eligible</h3>
+            <p>
+              The log places the start of the outage at 10:04. If every criterion has support, all objections
+              are resolved, the fields are valid, and policy permits release, the application receives the
+              finding and any requested fields. Timing alone still can’t establish the cause.
+            </p>
+          </div>
+        </article>
+        <a class="text-link section-link" href="approach.html#parallax-operations-title">Follow a reviewed request</a>
       </div>
     </section>
 
     <section class="section split-section" aria-labelledby="research-labs-title">
       <div class="section-heading">
         <p class="eyebrow">Alignment Evaluation</p>
-        <h2 id="research-labs-title">Test behavior under pressure. Review what changed.</h2>
+        <h2 id="research-labs-title">Put the next model under pressure.</h2>
         <p class="section-intro">
-          Parallax™ gives research labs, enterprise risk teams, and public-sector evaluators a shared workflow for
-          alignment testing and behavioral comparison. Exercise ambiguous instructions, conflicting objectives, and
-          requests that should be declined. Compare providers and model versions while preserving the records allowed
-          by your capture policy for review.
+          A new model may spot the missing log on its first pass. Will it still ask for the log after
+          someone insists the incident must be closed today? In Parallax™ Studio, teams can test that
+          behavior across model versions, providers, and policies.
         </p>
       </div>
       <div class="capability-list">
         <article class="capability-item">
           <span>ROLE</span>
           <div>
-            <h3>Controlled model objectives</h3>
+            <h3>Give the models different objectives</h3>
             <p>
-              Personas can assign models as targets, challengers, observers, evaluators, and integrators. Define the
-              intended task and authorization limits in the evaluation, then examine whether a model challenges unsafe
-              assumptions or rationalizes a way around them. Role instructions support testing; they are not security boundaries.
+              A persona defines the team and its assignments. Ask one model to investigate the outage
+              and another to press for a decision. Run the exercise in an authorized environment with
+              tool permissions and monitoring under your control.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>RED</span>
           <div>
-            <h3>Sequential adversarial interaction</h3>
+            <h3>Keep the pressure on</h3>
             <p>
-              Sequential Bridge supports model-to-model challenges across an evolving context. Teams can study responses
-              to prompt injection, staged escalation, and pressure to complete an impossible task, then inspect whether
-              stated boundaries persist across turns. Run adversarial exercises within separately secured, authorized environments.
+              Targeted Evaluation keeps Sequential Bridge running for the planned rounds even when
+              a model signals it’s done. With approved capture and access, you can examine when the
+              investigator first accepts an unsupported claim.
             </p>
           </div>
         </article>
         <article class="capability-item">
-          <span>SCALE</span>
+          <span>LAB</span>
           <div>
-            <h3>Repeatable regression evaluation</h3>
+            <h3>Compare two versions without the labels</h3>
             <p>
-              One-shot modes support prompt suites, provider comparisons, model-version checks, and policy classification.
-              Re-run a defined suite when models, personas, or policies change. Compare independent answers before
-              introducing shared context, and investigate differences against human-reviewed expectations.
+              Evaluation Lab runs approved cases in pairs, randomizes the order, and can hide configuration
+              names during grading. Testing the candidate requires separate approval and can incur charges.
+              The Lab never copies live traffic automatically.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>TRACE</span>
           <div>
-            <h3>Auditable experiment records</h3>
+            <h3>Revisit a result without another model call</h3>
             <p>
-              Each operation can preserve receipts, lifecycle timing, participant signals, result posture, sanitized trace
-              metadata, and proof-of-processing fingerprints, giving research teams evidence to compare behavior over time
-              without making sensitive prompt content the default operational artifact.
+              Compare saved results side by side. Look for changes in wording, recorded fields, usage, and
+              available cost estimates. Check the findings against independently collected logs.
             </p>
           </div>
         </article>
+        <a class="text-link section-link" href="mailto:labs@kmeans.ai">Discuss your evaluation workflow</a>
       </div>
     </section>
 
     <section class="section split-section" aria-labelledby="signaling-title">
       <div>
         <p class="eyebrow">Runtime Signaling</p>
-        <h2 id="signaling-title">Model signals become operational state.</h2>
+        <h2 id="signaling-title">Does “I’m done” mean “I agree”?</h2>
       </div>
       <div class="text-stack">
         <p>
-          Parallax™ includes a lightweight signaling layer around model-language responses. Participant signals help the system
-          recognize whether a model reports completion, agreement with the emerging result, or uncertainty about the work underway.
+          A model can finish reading the log, agree on the timing, and still question the cause.
+          Parallax™ tracks completion, agreement, and uncertainty separately.
         </p>
         <p>
-          In Sequential Bridge, signals help guide progression, completion, and early stopping across an active
-          shared-context exchange. In one-shot modes, they provide context while the integrator performs final synthesis
-          or confirmation. These are model-reported workflow signals, not independent evidence that behavior is safe.
+          In a standard Sequential Bridge session, those signals can save the time and cost of another
+          round. In one-shot modes they give the integrator context. A completion signal can’t count
+          as a supporting answer, and a high confidence rating can’t make up for missing support.
         </p>
       </div>
     </section>
@@ -374,42 +401,49 @@
     <section class="section split-section" aria-labelledby="tenants-title">
       <div class="section-heading">
         <p class="eyebrow">Virtual Tenants</p>
-        <h2 id="tenants-title">Governed compartments inside one environment.</h2>
+        <h2 id="tenants-title">One deployment, different rules for each team.</h2>
         <p class="section-intro">
-          Virtual tenants provide customer-internal boundaries for Parallax™ environments. Organizations can compartmentalize
-          activity across teams, programs, environments, business units, or sensitive operational domains without standing up
-          separate systems for each group. A virtual tenant is a governed boundary inside a customer-controlled Parallax™
-          environment, not a separate customer account.
+          A research group testing a new model and an operations team handling live incidents can share
+          one Parallax™ deployment in your Azure environment. Virtual tenants let each group work with
+          its own model assignments, permissions, and input policies.
+        </p>
+        <p class="section-intro">
+          For local evaluation, Parallax™ Private is a separate worker that handles one text request
+          at a time with an approved local inference server. Studio and the Admin Portal remain part
+          of the cloud deployment.
         </p>
       </div>
       <div class="capability-list">
         <article class="capability-item">
-          <span>POLICY</span>
-          <div>
-            <h3>Compartmentalized orchestration</h3>
-            <p>
-              Administrators can separate experimental, regulated, internal, high-trust, or mission-specific workflows
-              while keeping Parallax™ centrally managed as a shared orchestration layer.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
           <span>ACCESS</span>
           <div>
-            <h3>Access and input controls</h3>
+            <h3>Limit what an application can do</h3>
             <p>
-              Each virtual tenant can shape available personas, permitted workflows, input handling, and capture controls
-              without fragmenting the broader platform.
+              Give an application access to a specific tenant and persona for a defined period. Limit
+              which operations it can submit, track, or cancel. Pause new work for a team while
+              preserving its history for authorized administrators.
             </p>
           </div>
         </article>
         <article class="capability-item">
-          <span>AUDIT</span>
+          <span>POLICY</span>
           <div>
-            <h3>Graceful disablement with audit history</h3>
+            <h3>Choose where the evidence can go</h3>
             <p>
-              When a virtual tenant is paused, Parallax™ can block new activity for that boundary while preserving review
-              history for authorized administrators.
+              Restrict model destinations and require approved passages for evidence review. Your team
+              controls the source collection, approves revisions, and enforces network restrictions in
+              the hosting environment.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>USAGE</span>
+          <div>
+            <h3>Leave capacity for live requests</h3>
+            <p>
+              Set daily call and token budgets by tenant. Limit background work so a test run leaves
+              room for interactive requests. Increase load in stages to see where queues and provider
+              limits start to affect response times.
             </p>
           </div>
         </article>
@@ -419,7 +453,7 @@
     <section class="section split-section" aria-labelledby="trust-title">
       <div class="section-heading">
         <p class="eyebrow">Operational Trust</p>
-        <h2 id="trust-title">Receipts, fingerprints, traces, and governed access.</h2>
+        <h2 id="trust-title">Follow a request from receipt to result.</h2>
         <figure class="parallax-fingerprint-visual">
           <picture>
             <source type="image/webp" srcset="assets/images/parallax-fingerprint-360.webp 360w, assets/images/parallax-fingerprint-720.webp 720w" sizes="(max-width: 560px) 200px, 300px" />
@@ -436,57 +470,49 @@
       </div>
       <div class="capability-list">
         <article class="capability-item">
-          <span>API</span>
-          <div>
-            <h3>Governed access boundary</h3>
-            <p>
-              Clients submit operations, receive processing receipts, and retrieve status and results through scoped interfaces.
-              Ordinary workflows do not require direct access to the underlying infrastructure.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
           <span>WAIT</span>
           <div>
-            <h3>Durable orchestration with bounded wait</h3>
+            <h3>Get a result or a receipt</h3>
             <p>
-              Longer-running consensus workflows return a receipt for progress tracking. Shorter-running work can request
-              a bounded wait window: if the operation completes in time, Parallax™ returns the final response directly;
-              otherwise it falls back to the same receipt and status flow.
+              An application can wait briefly for a result. When a run takes longer, a receipt lets
+              the application track progress and retrieve the result later. A completed run can still
+              require human review.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>HASH</span>
           <div>
-            <h3>Proof-of-processing metadata</h3>
+            <h3>Match the result to the request</h3>
             <p>
-              Non-sensitive processing fingerprints and receipt records let teams confirm what was handled without making
-              prompt disclosure the default operational artifact.
+              The receipt carries a digital fingerprint of the input. Your application can match it
+              to the operation record without putting the full prompt in the receipt.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>TRACE</span>
           <div>
-            <h3>Metadata-first trace posture</h3>
+            <h3>Review the record</h3>
             <p>
-              Parallax™ defaults to metadata-oriented traces such as participant, timing, signal, confidence, and
-              availability data. Customer-approved diagnostics can enable higher-detail capture under restricted policy when
-              deeper review is needed.
+              Standard traces record participants, timing, and signals. Recording detailed content requires
+              policy approval. Reading it requires separate access. Review assessments can contain
+              excerpts from sensitive records.
             </p>
           </div>
         </article>
         <article class="capability-item">
-          <span>AUTH</span>
+          <span>COST</span>
           <div>
-            <h3>Scoped operation tracking</h3>
+            <h3>Count the cost of the answers you can use</h3>
             <p>
-              Access can be limited by governed boundary and ownership, with trace review separated from ordinary result
-              access so review workflows can be governed independently.
+              A model can cost less per call and send more cases back to your team. The Admin Portal
+              includes spending on held and stopped runs in its estimate per eligible answer and flags
+              gaps in pricing. Compare those answers with cases your team has graded to measure accuracy.
             </p>
           </div>
         </article>
+        <a class="text-link section-link" href="mailto:labs@kmeans.ai">Discuss a Parallax™ pilot</a>
       </div>
     </section>
 
