@@ -38,10 +38,6 @@ p {
 h1,
 h2 {
   max-width: 780px;
-  color: #070707;
-  font-family: var(--font-serif);
-  font-weight: 400;
-  line-height: 1.02;
 }
 
 h1 {
@@ -654,8 +650,7 @@ sup {
 
 @media (max-width: 560px) {
   h1 {
-    font-size: clamp(42px, 12vw, 48px);
-    line-height: 1.04;
+    font-size: clamp(40px, 12vw, 48px);
   }
 
   .hero-summary {
