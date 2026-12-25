@@ -186,12 +186,13 @@
         </article>
       </div>
       <section class="parallax-throughput-proof" aria-labelledby="cloud-title">
-        <h3 class="parallax-throughput-label" id="cloud-title">1,000 operations in one burst</h3>
+        <h3 class="parallax-throughput-label" id="cloud-title">1,000 operations in one run</h3>
         <p>
-          Parallax™ completed 1,000 one-shot operations in 41.3 seconds on Azure Functions with Anthropic
-          Service Tier 4 capacity. Claude Opus 4.8 and Sonnet 4.6 answered independently. Haiku 4.5 combined
-          their replies. We timed the entire batch, including all 3,000 model calls and orchestration.
-          This test predates optional answer review. Extra review calls can add time and cost.
+          Parallax™ completed 1,000 One-Shot Confirmation operations in 38.815 seconds of processor wall
+          time across two Azure Functions instances. The two reasoners, Claude Opus 5.6 and Claude Sonnet 5.6,
+          answered independently. As the integrator, Claude Haiku 5.5 checked whether their replies met the
+          66% consensus threshold. The rates cover all 3,000 chat completions and exclude warm-up.
+          Extra review calls can add time and cost.
         </p>
         <dl class="parallax-throughput-stats" data-count-up aria-label="Measured throughput results">
           <div>
@@ -203,24 +204,24 @@
             <dd data-count-to="3000">3,000</dd>
           </div>
           <div>
-            <dt>Elapsed time</dt>
-            <dd data-count-to="41.3" data-count-decimals="1" data-count-suffix="s">41.3s</dd>
+            <dt>Wall time</dt>
+            <dd data-count-to="38.815" data-count-decimals="3" data-count-suffix="s">38.815s</dd>
           </div>
           <div>
             <dt>Completion rate</dt>
-            <dd data-count-to="72.6" data-count-decimals="1" data-count-suffix="/sec">72.6/sec</dd>
+            <dd data-count-to="77.29" data-count-decimals="2" data-count-suffix="/sec">77.29/sec</dd>
           </div>
           <div>
             <dt>Operation rate</dt>
-            <dd data-count-to="24.2" data-count-decimals="1" data-count-suffix="/sec">24.2/sec</dd>
+            <dd data-count-to="25.76" data-count-decimals="2" data-count-suffix="/sec">25.76/sec</dd>
           </div>
         </dl>
         <div class="parallax-proof-badges" aria-label="Measured run conditions">
-          <span>No retries</span>
+          <span>No processing retries</span>
           <span>2 reasoners + 1 integrator</span>
-          <span>Orchestration included</span>
-          <span>Provider capacity available</span>
-          <span>Before scale-out tuning</span>
+          <span>100% of operations completed</span>
+          <span>2 Azure Functions instances</span>
+          <span>202 concurrent operations at peak</span>
         </div>
       </section>
     </section>
