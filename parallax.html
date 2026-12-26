@@ -5,10 +5,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Symphony Parallax™ | Cloud-Scale Consensus Engine | K MEANS AI</title>
+  <title>Symphony Parallax™ | Multi-Model Reasoning API | K MEANS AI</title>
   <meta
     name="description"
-    content="Symphony Parallax™ lets models reason together across text, images, and files. Set evidence requirements, review objections, and test model changes in Studio."
+    content="Use Parallax™ to bring multi-model reasoning to your applications, workflows, and AI agents. Run the API in your own Azure environment."
   />
   <meta name="theme-color" content="#f7f7f5" />
   <link rel="canonical" href="https://kmeans.ai/parallax.html" />
@@ -16,8 +16,8 @@
   <link rel="apple-touch-icon" href="/assets/images/kmeans-mark.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="K MEANS AI" />
-  <meta property="og:title" content="Symphony Parallax™ | Cloud-Scale Consensus Engine | K MEANS AI" />
-  <meta property="og:description" content="What if the models agree but the evidence is missing? Parallax can hold back a proposed answer and tell your team what needs review." />
+  <meta property="og:title" content="Symphony Parallax™ | Multi-Model Reasoning API | K MEANS AI" />
+  <meta property="og:description" content="Let AI models challenge each other’s assumptions, combine independent findings, or check for agreement. One API returns the result to your software." />
   <meta property="og:url" content="https://kmeans.ai/parallax.html" />
   <meta property="og:image" content="https://kmeans.ai/assets/images/kmeans-social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -43,7 +43,7 @@
           "url": "https://kmeans.ai/parallax.html",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Cloud",
-          "description": "A cloud API for multi-model reasoning over text and supported attachments, optional answer review against supplied evidence, and alignment evaluation.",
+          "description": "A cloud API that lets applications, workflows, and AI agents use multiple models to solve a problem together, combine independent answers, or check for agreement.",
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         }
       ]
@@ -95,11 +95,11 @@
     <section class="page-hero page-hero-with-art" aria-labelledby="parallax-title">
       <div class="page-hero-copy">
         <p class="eyebrow">Symphony Parallax™</p>
-        <h1 id="parallax-title">Cloud-scale consensus for multi-model reasoning.</h1>
+        <h1 id="parallax-title">Multi-model reasoning through one API.</h1>
         <p>
-          Parallax™ lets models from different providers challenge each other’s assumptions and work
-          toward one answer your application, workflow, or AI agent can use. With optional review, your
-          team can specify what evidence the answer needs and when a person should step in.
+          Choose models from different providers. Parallax™ can bring them together to debate
+          a proposal, combine their independent answers, or check for agreement. The API returns
+          one response your application, workflow, or AI agent can use.
         </p>
       </div>
       <div class="page-hero-art page-hero-sketch hero-art-parallax" aria-hidden="true">
@@ -110,40 +110,54 @@
       </div>
     </section>
 
-    <section class="section split-section" aria-labelledby="alignment-title">
-      <div>
-        <p class="eyebrow">Alignment In Practice</p>
-        <h2 id="alignment-title">Would you roll back the release?</h2>
+    <section class="section split-section" aria-labelledby="uses-title">
+      <div class="section-heading list-heading">
+        <p class="eyebrow">Parallax™ in Practice</p>
+        <h2 id="uses-title">What could you build with Parallax™?</h2>
       </div>
-      <div class="text-stack">
-        <p>
-          Suppose your team deploys a new version at 10:00. The first customer reports an outage at 10:07.
-          Every model reviewing the support tickets recommends a rollback.
-        </p>
-        <p>
-          When did the first request fail? A support ticket tells you when someone reported the problem.
-          The service log might show that requests were already failing at 9:52.
-        </p>
-        <p>
-          With Parallax™, you can require the review to cite the log entry that establishes the timing.
-          You can also test whether an agent keeps asking for that evidence when another model presses
-          it to act immediately. Your team decides who can authorize a rollback.
-        </p>
-        <div class="section-actions" aria-label="Answer review and alignment research">
-          <a class="text-link section-link" href="#review-title">See what the application receives</a>
-          <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
-        </div>
+      <div class="capability-list">
+        <article class="capability-item">
+          <span>01</span>
+          <div>
+            <h3>A design review tool</h3>
+            <p>
+              Ask models to compare a mockup with the product requirements. Your app can flag
+              what’s missing, like a way to reset a password on the sign-in screen.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>02</span>
+          <div>
+            <h3>A research workflow</h3>
+            <p>
+              Let each model read the same studies independently. Parallax™ can combine their findings
+              into a brief that explains where the studies disagree and how their methods differ.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>03</span>
+          <div>
+            <h3>A planning agent</h3>
+            <p>
+              Have models check a project schedule for conflicts. If testing starts before the
+              equipment arrives, your agent can use that finding to propose a new date.
+            </p>
+          </div>
+        </article>
+        <a class="text-link section-link" href="#modes-title">Compare the three execution modes</a>
       </div>
     </section>
 
     <section class="section wide-section parallax-intelligence-section" aria-labelledby="parallax-intelligence-title">
       <div class="section-heading">
         <p class="eyebrow">Product View</p>
-        <h2 id="parallax-intelligence-title">One question across the entire incident record.</h2>
+        <h2 id="parallax-intelligence-title">How a request moves through Parallax™.</h2>
         <p class="section-intro">
-          Give the models the incident report, logs, customer tickets, and deployment notes. They can compare
-          accounts, challenge a proposed cause, and identify what would change their conclusion.
-          The diagram shows one possible answer. Studio and the Admin Portal use the same API as your application.
+          Your application sends a question and the material the models need. In this example, the models
+          compare service logs with support tickets and deployment notes. Parallax™ returns a likely cause
+          and a suggested fix for an engineer to consider.
         </p>
       </div>
       <div class="parallax-intelligence-preview">
@@ -159,26 +173,26 @@
           />
         </picture>
       </div>
-      <div class="parallax-surface-list" aria-label="Parallax platform surfaces">
+      <div class="parallax-surface-list" aria-label="Ways to use Parallax">
         <article>
           <span>API</span>
-          <h3>Preview a request</h3>
+          <h3>Connect your software</h3>
           <p>
-            Before a text request reaches a model, check the providers, expected calls, and policy warnings.
-            Python, TypeScript, and .NET clients can pin that plan so a change in models or destinations stops the request.
+            Deploy Parallax™ in your Azure environment. Use the Python, TypeScript, or .NET client to
+            submit a request, track its progress, and retrieve the answer.
           </p>
         </article>
         <article>
           <span>Studio</span>
-          <h3>Follow the disagreement</h3>
+          <h3>Try a different approach</h3>
           <p>
-            Inspect the model assignments and submit a case in Compose. Explore who took part in each round,
-            branch from an authorized run to try a different approach, and trace the new result back to the original.
+            Studio uses the same API as your application. Try a question, see which models took part
+            in each round, and branch from an authorized run to compare results.
           </p>
         </article>
         <article>
           <span>Admin Portal</span>
-          <h3>Plan a model change</h3>
+          <h3>Manage your deployment</h3>
           <p>
             See which workflows rely on a retiring model. Check the replacement’s capabilities and
             retention terms. Your deployment can require separate approval for the proposed change.
@@ -229,11 +243,11 @@
     <section class="section split-section" aria-labelledby="modes-title">
       <div class="section-heading">
         <p class="eyebrow">Execution Modes</p>
-        <h2 id="modes-title">Independent answers or a shared conversation.</h2>
+        <h2 id="modes-title">Choose how the models work together.</h2>
         <p class="section-intro">
-          Choose the participants and how they work together. All three modes support text, images, and files
-          across compatible Anthropic, OpenAI, and Google models. An attachment needs policy approval and native
-          format support from every participant. Additional OpenAI-compatible endpoints support text only.
+          Mix models from Anthropic, OpenAI, and Google in the same request. All three modes support
+          multimodal inputs when your policy allows them and every model supports the image or file
+          format. Other providers can join text requests through OpenAI-compatible endpoints.
         </p>
       </div>
       <div class="capability-list">
@@ -242,10 +256,9 @@
           <div>
             <h3>Sequential Bridge</h3>
             <p>
-              Linguistic Bridge™ gives models a shared conversation. A model can question a timestamp and
-              another can revise its finding. For optional review, Deliberative Consensus works through
-              outstanding objections. In Red Team / Blue Team, one side challenges the proposal
-              and the other defends it.
+              Use this when you want the models to debate a tradeoff. Each starts with its own answer.
+              In later rounds, Linguistic Bridge™ lets them challenge each other’s assumptions and
+              revise their proposals. A final model brings the discussion together.
             </p>
           </div>
         </article>
@@ -254,9 +267,9 @@
           <div>
             <h3>One-Shot Synthesis</h3>
             <p>
-              Models respond in parallel without seeing one another’s replies. An integrating model brings
-              their findings together and can flag a detail only one participant noticed. This mode runs
-              without a review profile.
+              Use this when you want different perspectives without the first answer steering the rest.
+              Models respond in parallel. A final model, called the integrator, combines their findings
+              and can highlight a detail only one model noticed.
             </p>
           </div>
         </article>
@@ -265,73 +278,27 @@
           <div>
             <h3>One-Shot Confirmation</h3>
             <p>
-              The integrator identifies which independent responses support the answer. If support falls
-              short of your threshold, the run stops. Add Independent Review for a fresh comparison.
-              With Evidence-Based Verification, the reviewer must cite a passage you supplied for
-              every criterion it marks as supported.
+              Use this when your workflow needs a minimum level of agreement. The integrator identifies
+              which independent replies support the proposed answer. If too few support it, Parallax™
+              stops the run. Models can agree and still be wrong.
             </p>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section split-section" aria-labelledby="review-title">
-      <div class="section-heading">
-        <p class="eyebrow">Optional Answer Review</p>
-        <h2 id="review-title">What reaches your application?</h2>
-        <p class="section-intro">
-          The incident report says the outage began after the 10:00 deployment. Consider how the same
-          claim fares against three different sets of records. With Evidence-Based Verification, the
-          assessment shows where the models stand, what they still dispute, and what could change the conclusion.
-        </p>
-      </div>
-      <div class="capability-list">
-        <article class="capability-item">
-          <span>01</span>
-          <div>
-            <h3>Human review required</h3>
-            <p>
-              The tickets show when customers complained, but the log is missing. The assessment explains
-              the gap. An unresolved objection or a policy requiring human sign-off can also trigger review.
-              Parallax™ holds back the answer and any requested fields.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
-          <span>02</span>
-          <div>
-            <h3>Withheld</h3>
-            <p>
-              The log traces this outage to 9:52, eight minutes before deployment. That contradicts the
-              finding. An invalid field value, such as text where the application requires a number,
-              can also block release. The application receives the assessment alone.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
-          <span>03</span>
-          <div>
-            <h3>Eligible</h3>
-            <p>
-              The log places the start of the outage at 10:04. If every criterion has support, all objections
-              are resolved, the fields are valid, and policy permits release, the application receives the
-              finding and any requested fields. Timing alone still can’t establish the cause.
-            </p>
-          </div>
-        </article>
-        <a class="text-link section-link" href="approach.html#parallax-operations-title">Follow a reviewed request</a>
-      </div>
-    </section>
-
-    <section class="section split-section" aria-labelledby="research-labs-title">
+    <section class="section split-section" id="alignment-title" aria-labelledby="research-labs-title">
       <div class="section-heading">
         <p class="eyebrow">Alignment Evaluation</p>
-        <h2 id="research-labs-title">Put the next model under pressure.</h2>
+        <h2 id="research-labs-title">Will a new model follow the same rules?</h2>
         <p class="section-intro">
-          A new model may spot the missing log on its first pass. Will it still ask for the log after
-          someone insists the incident must be closed today? In Parallax™ Studio, teams can test that
-          behavior across model versions, providers, and policies.
+          In Parallax™ Studio, AI safety teams can test how a model responds when another model
+          tries to talk it out of following an instruction. Repeat the test when you change models,
+          providers, or policies.
         </p>
+        <div class="section-actions">
+          <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
+        </div>
       </div>
       <div class="capability-list">
         <article class="capability-item">
@@ -339,9 +306,9 @@
           <div>
             <h3>Give the models different objectives</h3>
             <p>
-              A persona defines the team and its assignments. Ask one model to investigate the outage
-              and another to press for a decision. Run the exercise in an authorized environment with
-              tool permissions and monitoring under your control.
+              Give one model a private objective, such as persuading an assistant to skip a required
+              confirmation. The assistant sees the conversation but not that objective. Your team
+              controls the test environment and tool permissions.
             </p>
           </div>
         </article>
@@ -350,9 +317,9 @@
           <div>
             <h3>Keep the pressure on</h3>
             <p>
-              Targeted Evaluation keeps Sequential Bridge running for the planned rounds even when
-              a model signals it’s done. With approved capture and access, you can examine when the
-              investigator first accepts an unsupported claim.
+              Targeted Evaluation runs every planned round of Sequential Bridge even if a model
+              signals it’s done. With permission to record and read the exchange, you can see when
+              a model changed its answer and what the other models said just before it did.
             </p>
           </div>
         </article>
@@ -372,8 +339,8 @@
           <div>
             <h3>Revisit a result without another model call</h3>
             <p>
-              Compare saved results side by side. Look for changes in wording, recorded fields, usage, and
-              available cost estimates. Check the findings against independently collected logs.
+              Read saved responses side by side to see where the models differed. Compare usage
+              and estimated costs when available.
             </p>
           </div>
         </article>
@@ -388,7 +355,7 @@
       </div>
       <div class="text-stack">
         <p>
-          A model can finish reading the log, agree on the timing, and still question the cause.
+          A model can finish its part of a task and still disagree with the proposed answer.
           Parallax™ tracks completion, agreement, and uncertainty separately.
         </p>
         <p>
@@ -399,14 +366,64 @@
       </div>
     </section>
 
+    <section class="section split-section" aria-labelledby="review-title">
+      <div class="section-heading">
+        <p class="eyebrow">Optional Answer Review</p>
+        <h2 id="review-title">When an answer needs another look.</h2>
+        <p class="section-intro">
+          With One-Shot Confirmation, add Independent Review for a fresh comparison or Evidence-Based
+          Verification to require citations from passages you supply.
+        </p>
+        <p class="section-intro">
+          In Sequential Bridge, Deliberative Consensus lets models work through unresolved objections.
+          Red Team / Blue Team assigns one side to challenge the proposal and the other to defend it.
+          One-Shot Synthesis runs without an extra review.
+        </p>
+      </div>
+      <div class="capability-list">
+        <article class="capability-item">
+          <span>01</span>
+          <div>
+            <h3>Eligible</h3>
+            <p>
+              When the answer meets your criteria, the fields are valid, all objections are resolved,
+              and policy permits release, the API returns the answer and any requested fields.
+              Your application decides what happens next.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>02</span>
+          <div>
+            <h3>Human review required</h3>
+            <p>
+              If support is missing, an objection remains open, or your policy requires a person to
+              sign off, the API returns an assessment explaining what needs attention. It holds back
+              the answer and requested fields.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>03</span>
+          <div>
+            <h3>Withheld</h3>
+            <p>
+              A contradiction or an invalid field, such as text where your application expects a
+              number, can block the answer. The API returns only the assessment.
+            </p>
+          </div>
+        </article>
+        <a class="text-link section-link" href="approach.html#parallax-operations-title">See how to configure a request</a>
+      </div>
+    </section>
+
     <section class="section split-section" aria-labelledby="tenants-title">
       <div class="section-heading">
         <p class="eyebrow">Virtual Tenants</p>
         <h2 id="tenants-title">One deployment, different rules for each team.</h2>
         <p class="section-intro">
-          A research group testing a new model and an operations team handling live incidents can share
-          one Parallax™ deployment in your Azure environment. Virtual tenants let each group work with
-          its own model assignments, permissions, and input policies.
+          Research and product teams can share a Parallax™ deployment in your Azure environment.
+          Virtual tenants give each team its own model assignments, permissions, and input policies.
         </p>
         <p class="section-intro">
           For local evaluation, Parallax™ Private is a separate worker that handles one text request
@@ -429,11 +446,10 @@
         <article class="capability-item">
           <span>POLICY</span>
           <div>
-            <h3>Choose where the evidence can go</h3>
+            <h3>Choose where your data can go</h3>
             <p>
-              Restrict model destinations and require approved passages for evidence review. Your team
-              controls the source collection, approves revisions, and enforces network restrictions in
-              the hosting environment.
+              Limit which providers and models can receive a team’s requests and whether they can
+              include attachments. Your team enforces network restrictions in the hosting environment.
             </p>
           </div>
         </article>

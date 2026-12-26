@@ -5,10 +5,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Approach | Verifiable AI Consensus | K MEANS AI</title>
+  <title>Approach | How AI Models Work Together | K MEANS AI</title>
   <meta
     name="description"
-    content="A practical approach to accountable AI: evaluate alignment, challenge assumptions, preserve evidence, and combine governed model consensus with human oversight."
+    content="How K MEANS AI coordinates multiple models, compares their answers, and tests whether working together improves the result."
   />
   <meta name="theme-color" content="#f7f7f5" />
   <link rel="canonical" href="https://kmeans.ai/approach.html" />
@@ -16,8 +16,8 @@
   <link rel="apple-touch-icon" href="/assets/images/kmeans-mark.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="K MEANS AI" />
-  <meta property="og:title" content="Approach | Verifiable AI Consensus | K MEANS AI" />
-  <meta property="og:description" content="Evaluate alignment, challenge assumptions, and preserve evidence through governed multi-model reasoning and human oversight." />
+  <meta property="og:title" content="Approach | How AI Models Work Together | K MEANS AI" />
+  <meta property="og:description" content="Learn when to ask AI models for independent answers, when to let them debate, and how to judge the result." />
   <meta property="og:url" content="https://kmeans.ai/approach.html" />
   <meta property="og:image" content="https://kmeans.ai/assets/images/kmeans-social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -72,11 +72,10 @@
     <section class="page-hero page-hero-with-art" aria-labelledby="approach-title">
       <div class="page-hero-copy">
         <p class="eyebrow">Approach</p>
-        <h1 id="approach-title">From many voices to one defensible answer.</h1>
+        <h1 id="approach-title">How we put models to work together.</h1>
         <p>
-          K MEANS AI builds consensus infrastructure around a disciplined loop: define the task and its boundaries,
-          challenge assumptions, integrate responses, and preserve evidence for review. Alignment requires ongoing
-          evaluation of that process, especially when models, instructions, or operating conditions change.
+          Should the models see each other’s answers? If you need independent judgments, let each
+          model finish first. If you’re refining a proposal, give the others a chance to challenge it.
         </p>
       </div>
       <div class="page-hero-art page-hero-sketch hero-art-approach" aria-hidden="true">
@@ -89,62 +88,58 @@
 
     <section class="section split-section" aria-labelledby="operating-model-title">
       <div class="section-heading list-heading">
-        <p class="eyebrow">Operating Model</p>
-        <h2 id="operating-model-title">A repeatable pipeline for verifiable multi-model reasoning.</h2>
+        <p class="eyebrow">Our Method</p>
+        <h2 id="operating-model-title">Start with the problem.</h2>
       </div>
       <div class="capability-list">
         <article class="capability-item">
           <span>01</span>
           <div>
-            <h3>Define intent and boundaries</h3>
+            <h3>Define a useful answer</h3>
             <p>
-              Start with the intended outcome, authorized scope, and conditions that require stopping or human review.
-              Choose adversarial scrutiny, collaborative synthesis, or independent comparison to fit the risk. A model’s
-              interpretation of the task must not grant it additional authority.
+              What will a person or application do with the result? Decide which constraints matter,
+              what a useful answer must include, and when to ask a person to step in.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>02</span>
           <div>
-            <h3>Run multi-model deliberation</h3>
+            <h3>Give each model a job</h3>
             <p>
-              Independent models contribute arguments, critiques, counter-arguments, and specialized interpretations into
-              a shared session. Each turn becomes context another participant can inspect, challenge, or repair before a
-              final output is integrated.
+              For a fresh perspective, give each model the same question. For a design critique,
+              ask one to propose a solution and another to find the conditions under which it fails.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>03</span>
           <div>
-            <h3>Maintain a shared context space</h3>
+            <h3>Decide when to share replies</h3>
             <p>
-              The shared context carries evidence, assumptions, objections, and revisions across turns. In a multimodal
-              Parallax™ session, every participant can examine the same supported attachment. When models disagree about
-              a screenshot, they can refer to the same visual evidence as they test their interpretations.
+              Models can examine the same document or image without seeing one another’s conclusions.
+              When you want them to challenge an assumption, bring their replies into a shared conversation.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>04</span>
           <div>
-            <h3>Arbitrate and integrate</h3>
+            <h3>Bring the findings together</h3>
             <p>
-              A designated integrator distills facts, inferences, and uncertainties into a unified response. Keep
-              unresolved objections visible for review. The integrator is also a model, and its assessment needs
-              validation against evidence and the standards set for the task.
+              One model, the integrator, draws on the others’ contributions to write the answer.
+              It can explain where they agree and which open questions could change the conclusion.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>05</span>
           <div>
-            <h3>Check what the evidence supports</h3>
+            <h3>Measure what changed</h3>
             <p>
-              A model can be certain about a detail the evidence never established. Check the answer against
-              cases people have reviewed. Look for errors the models share and objections that would change
-              the conclusion.
+              Compare the group’s result with your best single model on the same tasks. Count the
+              errors the group caught and the ones it introduced. Weigh that difference against
+              the cost of the extra calls.
             </p>
           </div>
         </article>
@@ -154,99 +149,98 @@
     <section class="section split-section" aria-labelledby="parallax-operations-title">
       <div class="section-heading list-heading">
         <p class="eyebrow">Parallax™ In Operation</p>
-        <h2 id="parallax-operations-title">What would make you hold back an answer?</h2>
+        <h2 id="parallax-operations-title">From an API request to a usable answer.</h2>
       </div>
       <div class="capability-list">
         <article class="capability-item">
-          <span>PLAN</span>
-          <div>
-            <h3>Set the conditions before the run</h3>
-            <p>
-              Suppose an application needs to know whether an outage began after a deployment. Define
-              what would establish the timing, supply the relevant records, and choose when a person
-              must review the finding. Preview the plan for a text request before calling any models.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
           <span>MODE</span>
           <div>
-            <h3>Choose when the models can compare notes</h3>
+            <h3>Choose an execution mode</h3>
             <p>
-              Sequential Bridge lets one model question another’s reading of the log. To find out whether
-              each model would catch a discrepancy on its own, start with independent responses in
-              One-Shot Confirmation.
+              Choose Sequential Bridge for a discussion. If the models should work independently,
+              One-Shot Synthesis combines their findings and One-Shot Confirmation checks how
+              many of them support the proposed answer.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>CHECK</span>
           <div>
-            <h3>Count the answers that support the finding</h3>
+            <h3>Set the level of agreement</h3>
             <p>
               In One-Shot Confirmation, the integrator identifies which replies support the proposal.
-              Parallax™ stops the run if support falls below your threshold. A completion signal alone
-              contributes no support. Confidence is a separate judgment.
+              Parallax™ stops the run if support falls below your threshold, even if the integrator
+              is confident in the answer.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>REVIEW</span>
           <div>
-            <h3>Ask which entry establishes the time</h3>
+            <h3>Add a review when you need one</h3>
             <p>
-              Add Evidence-Based Verification to require a citation for each supported criterion. Parallax™
-              checks that the citation points to a passage you supplied. Whether that passage describes
-              the first failed request or just the first customer complaint still takes judgment.
+              For example, add Evidence-Based Verification to One-Shot Confirmation to trace claims
+              back to a document. Parallax™ checks that each quoted passage appears in the material
+              you supplied. Whether it supports the claim still takes judgment.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>PLAN</span>
+          <div>
+            <h3>Preview the request</h3>
+            <p>
+              Before sending a text request to any model, check which providers will receive it,
+              how many calls to expect, and whether your policies raise any warnings.
+              You can pin the plan so the request stops if the configuration changes.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>RESULT</span>
           <div>
-            <h3>Check what the application received</h3>
+            <h3>Use the result in your workflow</h3>
             <p>
-              Only an eligible review releases the proposed answer and any requested fields. When
-              Parallax™ withholds the answer or calls for human review, the assessment explains why.
-              A missing or invalid review can stop the run entirely. The application still enforces
-              its own checks and permissions.
+              Your application can display the answer, pass it to an agent, or use it in the next
+              step of a workflow. If you enable review, only an eligible result includes the answer
+              and requested fields. Your software still controls which actions are allowed.
             </p>
           </div>
         </article>
-        <a class="text-link section-link" href="parallax.html#review-title">Compare the three review outcomes</a>
+        <a class="text-link section-link" href="parallax.html#modes-title">Explore Parallax™ execution modes</a>
       </div>
     </section>
 
     <section class="section split-section" aria-labelledby="arbiter-title">
       <div>
-        <p class="eyebrow">Independent Review</p>
+        <p class="eyebrow">Optional Review</p>
         <h2 id="arbiter-title">Who checks the integrator?</h2>
       </div>
       <div class="text-stack">
         <p>
-          The model that brings the responses together can miss the same detail as every other
-          participant. An optional review gives the team a fresh reading of the proposal against
-          its criteria, including objections from a single model.
+          The model that writes the final answer can overlook an objection that only one other
+          model raised. With Independent Review, a reviewer checks the proposal against your
+          criteria and considers unresolved objections.
         </p>
         <p>
           Parallax™ uses a different configured integrator model for review when one is available.
-          Otherwise, it uses the same model with fresh context and reports that limitation. Compare the finding
-          with the original records before acting on it.
+          Otherwise, it uses the same model with fresh context and reports that limitation.
         </p>
+        <a class="text-link section-link" href="parallax.html#review-title">See how review affects the answer</a>
       </div>
     </section>
 
     <section class="section split-section" aria-labelledby="standards-title">
       <div class="section-heading list-heading">
         <p class="eyebrow">Design Standards</p>
-        <h2 id="standards-title">What must be true before an output deserves trust.</h2>
+        <h2 id="standards-title">How we evaluate the system.</h2>
       </div>
       <div class="capability-list">
         <article class="capability-item">
           <span>TRACE</span>
           <div>
             <h3>Traceability</h3>
-            <p>Every major claim should connect back to the shared-context deliberation that produced it: who argued for it, who challenged it, and what changed.</p>
+            <p>With permission to record the exchange, trace a claim back to the model that made it and see how other models responded.</p>
           </div>
         </article>
         <article class="capability-item">
@@ -274,14 +268,14 @@
           <span>SCOPE</span>
           <div>
             <h3>Layered security</h3>
-            <p>Pair reasoning oversight with least-privilege credentials, network isolation, and monitoring outside model control. Parallax™ tenant policies govern its workflows; they do not replace sandboxing or secure downstream systems.</p>
+            <p>Limit credentials and network access to what each task requires. Enforce permissions and monitor actions outside the models’ control.</p>
           </div>
         </article>
         <article class="capability-item">
           <span>CHECK</span>
           <div>
-            <h3>Agreement with evidence</h3>
-            <p>Compare independent responses as well as shared-context deliberation. Test for correlated errors, persuasion, and misplaced confidence; a unanimous result can still be wrong or unsafe.</p>
+            <h3>Shared mistakes</h3>
+            <p>Check unanimous answers against results you know. Compare the first replies with the final answer to see whether the models made the same mistake independently or persuaded each other.</p>
           </div>
         </article>
       </div>

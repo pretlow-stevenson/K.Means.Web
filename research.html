@@ -8,7 +8,7 @@
   <title>Research | AI Alignment and Multi-Model Reasoning | K MEANS AI</title>
   <meta
     name="description"
-    content="Research on AI alignment, recent agent security incidents, and governed multi-model evaluation. Explore the evidence and how Parallax supports accountable reasoning."
+    content="K MEANS AI studies how AI models influence one another, when collaboration improves an answer, and how to test alignment across models."
   />
   <meta name="theme-color" content="#f7f7f5" />
   <link rel="canonical" href="https://kmeans.ai/research.html" />
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="K MEANS AI" />
   <meta property="og:title" content="Research | AI Alignment and Multi-Model Reasoning | K MEANS AI" />
-  <meta property="og:description" content="AI alignment, recent agent security incidents, and the case for governed multi-model evaluation with reviewable evidence." />
+  <meta property="og:description" content="Explore our research on multi-model reasoning and alignment, along with recent studies and reports on AI security." />
   <meta property="og:url" content="https://kmeans.ai/research.html" />
   <meta property="og:image" content="https://kmeans.ai/assets/images/kmeans-social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -74,11 +74,11 @@
     <section class="page-hero page-hero-with-art" aria-labelledby="research-title">
       <div class="page-hero-copy">
         <p class="eyebrow">Research</p>
-        <h1 id="research-title">Alignment needs evidence.</h1>
+        <h1 id="research-title">How do AI models influence each other?</h1>
         <p>
-          K MEANS AI studies how structured model critique, independent comparison, and governed evaluation can support
-          more accountable AI. We treat alignment as a continuing question about behavior: whether a system respects
-          human intent, authorization, and constraints as its tasks, context, and capabilities change.
+          We study when models help each other catch a mistake and when they spread it.
+          We also test whether a model follows its instructions when another model pressures
+          it to break the rules.
         </p>
       </div>
       <div class="page-hero-art page-hero-sketch hero-art-research" aria-hidden="true">
@@ -92,18 +92,16 @@
     <section class="section split-section" aria-labelledby="single-model-risk-title">
       <div>
         <p class="eyebrow">Research Problem</p>
-        <h2 id="single-model-risk-title">Risk narrows to one trusted compass.</h2>
+        <h2 id="single-model-risk-title">A correct answer can hide a problem.</h2>
       </div>
       <div class="text-stack">
         <p>
-          Today’s AI workflows often let one model become the trusted compass for a decision. That concentrates judgment in
-          a single point of failure: no independent critique, no structured convergence, and limited visibility into whether
-          the answer survived meaningful challenge.
+          An agent can complete a task and still use a tool it had no permission to use. To evaluate
+          its behavior, a team needs to compare what the agent did with what it was allowed to do.
         </p>
         <p>
-          A model can also pursue a legitimate objective through unauthorized means. That expands the evaluation question
-          from answer quality to the path taken, the boundaries respected, and the point at which the system should stop.
-          Adding more models creates more opportunities for scrutiny, but shared context can also propagate a mistaken premise.
+          Adding another model raises a question of its own. Will it challenge the first model’s
+          interpretation of the rules, or accept that interpretation and repeat the mistake?
         </p>
       </div>
     </section>
@@ -336,7 +334,7 @@
     <section class="section split-section" aria-labelledby="thesis-title">
       <div class="section-heading list-heading">
         <p class="eyebrow">Research Thesis</p>
-        <h2 id="thesis-title">Model diversity is valuable only when disagreement is structured.</h2>
+        <h2 id="thesis-title">What changes the group’s answer?</h2>
       </div>
       <div class="capability-list">
         <article class="capability-item">
@@ -344,9 +342,8 @@
           <div>
             <h3>Adversarial and collaborative modes</h3>
             <p>
-              Different tasks require different reasoning postures. Some require models to challenge each other’s claims;
-              others require synthesis, specialization, and cooperative refinement. We study the protocol layer that
-              decides when critique, collaboration, or arbitration should dominate.
+              Does a group reach a better answer when one model’s job is to challenge the others?
+              We compare those exchanges with ones where everyone works toward a shared goal.
             </p>
           </div>
         </article>
@@ -355,22 +352,19 @@
           <div>
             <h3>Shared reasoning context</h3>
             <p>
-              Arguments, critiques, counter-arguments, assumptions, uncertainties, and source context need to live in one
-              shared workspace that participants can reference as the session evolves. Without shared context, multi-model
-              systems produce parallel monologues. With shared context, models can answer, challenge, and repair one another
-              through traceable deliberation. We also study whether shared context spreads errors or suppresses dissent,
-              using independent responses as a comparison point.
+              An early reply can steer a whole conversation. Comparing independent answers with later
+              rounds helps us see which ideas the models arrived at on their own.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>03</span>
           <div>
-            <h3>Neutral integration</h3>
+            <h3>How the final model chooses</h3>
             <p>
-              Consensus is not averaging. A neutral integrator must distill facts, inferences, assumptions, and open
-              uncertainties into one unified representation while preserving why the answer converged, where it did not,
-              and how confident the system should be.
+              The model that writes the final answer has to weigh competing arguments. We’re
+              interested in what happens when the strongest argument comes from the only model
+              that disagrees.
             </p>
           </div>
         </article>
@@ -379,9 +373,9 @@
           <div>
             <h3>Confidence scoring</h3>
             <p>
-              We study confidence through convergence, disagreement quality, and reasoning quality. A confidence label
-              describes an assessment of the output; it is not a calibrated probability of correctness or proof of alignment.
-              Its usefulness must be checked against external evidence and human-reviewed outcomes.
+              Does a higher confidence score actually predict a better answer? We compare those
+              scores with human judgments. A score alone can’t tell you the probability that an
+              answer is correct.
             </p>
           </div>
         </article>
@@ -391,26 +385,19 @@
     <section class="section split-section" aria-labelledby="bridge-research-title">
       <div>
         <p class="eyebrow">Core Protocol</p>
-        <h2 id="bridge-research-title">Linguistic Bridge™ creates the substrate for model-to-model reasoning.</h2>
+        <h2 id="bridge-research-title">Inside a conversation between models.</h2>
       </div>
       <div class="text-stack">
         <p>
-          Linguistic Bridge™ creates a shared context where multiple models can understand, critique, and
-          communicate with each other through a managed reasoning workspace. The models remain independent reasoning threads,
-          but each thread can see the evolving session, making the interaction legible enough to converge into a stronger
-          unified result.
+          We built Linguistic Bridge™ to let models from different providers respond directly to
+          each other. We can change who takes part, what role each model plays, and when the
+          models see one another’s replies.
         </p>
         <p>
-          This is the distinction between prompt orchestration and consensus infrastructure. Parallel prompting can collect
-          more opinions; consensus infrastructure gives those opinions a shared workspace, captures disagreement, evaluates
-          the reasoning behind it, and produces a defensible unified output.
+          In a recorded exchange, we can follow a particular objection from the moment a model
+          raises it to the final answer. Did the other models resolve it, or did it just disappear?
         </p>
-        <p>
-          That substrate matters because model diversity is only useful when it is not locked to a single vendor family or
-          fixed quorum. Linguistic Bridge™ can coordinate configured N-model groups through native Anthropic, OpenAI, and
-          Google adapters, with additional compatible providers joining through OpenAI-compatible API endpoints when their
-          capabilities fit the experiment.
-        </p>
+        <a class="text-link section-link" href="linguistic-bridge.html">Explore Linguistic Bridge™</a>
       </div>
     </section>
 
@@ -435,8 +422,8 @@
           withheld answers, and stopped runs across the full set. Measure the time and cost of each approach.
         </p>
         <p>
-          Researchers can also replay labeled cases offline to study when another round of discussion
-          would have helped. These experiments leave live requests unchanged.
+          Researchers can also replay recorded rounds offline to check whether the answer improved
+          as the conversation continued. These experiments leave live requests unchanged.
         </p>
         <div class="section-actions">
           <a class="text-link section-link" href="parallax.html#research-labs-title">Explore evaluation in Studio</a>
@@ -446,43 +433,43 @@
 
     <section class="section split-section" aria-labelledby="domains-title">
       <div class="section-heading list-heading">
-        <p class="eyebrow">Application Domains</p>
-        <h2 id="domains-title">Built for areas where trust matters more than novelty.</h2>
+        <p class="eyebrow">Possible Applications</p>
+        <h2 id="domains-title">Where could another perspective help?</h2>
       </div>
       <div class="capability-list">
         <article class="capability-item">
           <span>LAB</span>
           <div>
             <h3>AI research labs</h3>
-            <p>Alignment regression evaluation, guardrail stress testing, and comparison across model versions, providers, and policy configurations, with attention to shared failure modes.</p>
+            <p>Compare two versions of a model on the same safety tests. Look for instructions the newer version stops following under pressure.</p>
           </div>
         </article>
         <article class="capability-item">
           <span>FIN</span>
           <div>
             <h3>Finance</h3>
-            <p>Structured risk analysis, scenario review, compliance-sensitive reasoning, and transparent comparison of competing interpretations for qualified human review.</p>
+            <p>Ask models to compare two forecasts and identify which assumptions account for the difference so an analyst can test them.</p>
           </div>
         </article>
         <article class="capability-item">
           <span>HLT</span>
           <div>
             <h3>Healthcare</h3>
-            <p>Transparent clinical reasoning support, structured uncertainty, and workflows where independent critique can reduce overconfident answers.</p>
+            <p>Compare drafts of patient instructions and flag conflicting or ambiguous wording for a clinician to review.</p>
           </div>
         </article>
         <article class="capability-item">
           <span>INT</span>
           <div>
             <h3>Government and intelligence</h3>
-            <p>Reviewable synthesis of conflicting or incomplete information, explicit scope for evaluation, and governed access for programs where authorization and provenance matter.</p>
+            <p>Have models read public reports independently and identify competing explanations an analyst should investigate.</p>
           </div>
         </article>
         <article class="capability-item">
           <span>SCI</span>
           <div>
             <h3>Scientific research</h3>
-            <p>Repeatable experiments that compare competing hypotheses, record assumptions, and identify evidence that could change a conclusion.</p>
+            <p>Give models two hypotheses that fit the same observations. Ask them to propose an experiment that could distinguish between the two.</p>
           </div>
         </article>
       </div>
