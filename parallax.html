@@ -43,7 +43,7 @@
           "url": "https://kmeans.ai/parallax.html",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Cloud",
-          "description": "A cloud API that lets applications, workflows, and AI agents use multiple models to solve a problem together, combine independent answers, or check for agreement.",
+          "description": "An API for multi-model reasoning in your Azure environment. Parallax combines independent answers, checks agreement, or lets models debate a proposal.",
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         }
       ]
@@ -58,9 +58,9 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400&amp;family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@18,325&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@18,325&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css?v=type-1" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=type-1" />
+  <link rel="stylesheet" href="assets/css/pages.css?v=type-2" />
   <script defer src="assets/js/site-motion.js?v=layout-1"></script>
 </head>
 
@@ -97,9 +97,10 @@
         <p class="eyebrow">Symphony Parallax™</p>
         <h1 id="parallax-title">Multi-model reasoning through one API.</h1>
         <p>
-          Choose models from different providers. Parallax™ can bring them together to debate
-          a proposal, combine their independent answers, or check for agreement. The API returns
-          one response your application, workflow, or AI agent can use.
+          Choose how many models tackle a problem and which providers to use. Parallax™ can bring the models
+          together to debate a proposal, combine their independent answers, or check for agreement. Your
+          application, workflow, or AI agent can use the result through one API in your own Azure
+          environment.
         </p>
       </div>
       <div class="page-hero-art page-hero-sketch hero-art-parallax" aria-hidden="true">
@@ -111,9 +112,14 @@
     </section>
 
     <section class="section split-section" aria-labelledby="uses-title">
-      <div class="section-heading list-heading">
+      <div class="section-heading">
         <p class="eyebrow">Parallax™ in Practice</p>
         <h2 id="uses-title">What could you build with Parallax™?</h2>
+        <p class="section-intro">
+          We’re ready to pilot Parallax™ with AI safety and engineering teams. Start with cases your
+          reviewers have already graded so you can measure where another model makes a difference.
+        </p>
+        <a class="text-link section-link" href="mailto:labs@kmeans.ai?subject=Parallax%20pilot">Discuss a pilot</a>
       </div>
       <div class="capability-list">
         <article class="capability-item">
@@ -178,16 +184,16 @@
           <span>API</span>
           <h3>Connect your software</h3>
           <p>
-            Deploy Parallax™ in your Azure environment. Use the Python, TypeScript, or .NET client to
-            submit a request, track its progress, and retrieve the answer.
+            Use the Python, TypeScript, or .NET client to submit a text request, track its progress, and
+            retrieve the result. Your software decides what to do next.
           </p>
         </article>
         <article>
           <span>Studio</span>
-          <h3>Try a different approach</h3>
+          <h3>Compare model responses</h3>
           <p>
-            Studio uses the same API as your application. Try a question, see which models took part
-            in each round, and branch from an authorized run to compare results.
+            Studio uses the same API as your application. Follow a question through each round or branch
+            from a run you can access to see what changes with a different set of models.
           </p>
         </article>
         <article>
@@ -200,13 +206,16 @@
         </article>
       </div>
       <section class="parallax-throughput-proof" aria-labelledby="cloud-title">
-        <h3 class="parallax-throughput-label" id="cloud-title">1,000 operations in one run</h3>
+        <h3 class="parallax-throughput-label" id="cloud-title">Azure load test with 1,000 operations</h3>
         <p>
           Parallax™ completed 1,000 One-Shot Confirmation operations in 38.815 seconds of processor wall
-          time across two Azure Functions instances. The test ran on Anthropic’s Custom tier with two
-          reasoners, Claude Opus 5.6 and Claude Sonnet 5.6, answering independently. As the integrator,
-          Claude Haiku 5.5 checked whether their replies met the 66% consensus threshold. The rates cover
-          all 3,000 chat completions and exclude warm-up. Extra review calls can add time and cost.
+          time across two Azure Functions instances. For this run on Anthropic’s Custom tier, Claude Opus
+          5.6 and Claude Sonnet 5.6 answered independently. Claude Haiku 5.5 served as the integrator. At a
+          66% threshold, both reasoners had to support the answer.
+        </p>
+        <p>
+          We measured throughput from the first processor start to the last completed operation,
+          excluding warm-up. We left optional review off. Answer quality requires a separate test.
         </p>
         <dl class="parallax-throughput-stats" data-count-up aria-label="Measured throughput results">
           <div>
@@ -214,11 +223,11 @@
             <dd data-count-to="1000">1,000</dd>
           </div>
           <div>
-            <dt>Completions</dt>
+            <dt>Chat completions</dt>
             <dd data-count-to="3000">3,000</dd>
           </div>
           <div>
-            <dt>Wall time</dt>
+            <dt>Processor wall time</dt>
             <dd data-count-to="38.815" data-count-decimals="3" data-count-suffix="s">38.815s</dd>
           </div>
           <div>
@@ -232,7 +241,7 @@
         </dl>
         <div class="parallax-proof-badges" aria-label="Measured run conditions">
           <span>No processing retries</span>
-          <span>2 reasoners + 1 integrator</span>
+          <span>2 reasoners + 1 integrator in this run</span>
           <span>100% of operations completed</span>
           <span>2 Azure Functions instances</span>
           <span>202 concurrent operations at peak</span>
@@ -245,9 +254,10 @@
         <p class="eyebrow">Execution Modes</p>
         <h2 id="modes-title">Choose how the models work together.</h2>
         <p class="section-intro">
-          Mix models from Anthropic, OpenAI, and Google in the same request. All three modes support
-          multimodal inputs when your policy allows them and every model supports the image or file
-          format. Other providers can join text requests through OpenAI-compatible endpoints.
+          In all three modes, you choose two or more reasoning models and one integrator for each operation.
+          You can mix models from Anthropic, OpenAI, and Google in the same multimodal request when policy
+          permits and every model supports the file type. Other providers can participate in text requests
+          through OpenAI-compatible endpoints.
         </p>
       </div>
       <div class="capability-list">
@@ -256,9 +266,9 @@
           <div>
             <h3>Sequential Bridge</h3>
             <p>
-              Use this when you want the models to debate a tradeoff. Each starts with its own answer.
-              In later rounds, Linguistic Bridge™ lets them challenge each other’s assumptions and
-              revise their proposals. A final model brings the discussion together.
+              When a decision involves tradeoffs, let the models challenge one another. Each answers
+              independently at first. In later rounds, Linguistic Bridge™ lets them question assumptions and
+              revise their proposals. The integrator draws on the discussion to write the answer.
             </p>
           </div>
         </article>
@@ -267,9 +277,9 @@
           <div>
             <h3>One-Shot Synthesis</h3>
             <p>
-              Use this when you want different perspectives without the first answer steering the rest.
-              Models respond in parallel. A final model, called the integrator, combines their findings
-              and can highlight a detail only one model noticed.
+              For independent perspectives, have the models answer in parallel. Each works without seeing
+              the others’ replies. The integrator combines their findings and can highlight a detail only
+              one noticed.
             </p>
           </div>
         </article>
@@ -278,9 +288,9 @@
           <div>
             <h3>One-Shot Confirmation</h3>
             <p>
-              Use this when your workflow needs a minimum level of agreement. The integrator identifies
-              which independent replies support the proposed answer. If too few support it, Parallax™
-              stops the run. Models can agree and still be wrong.
+              Set the minimum level of agreement your workflow requires. The integrator identifies which
+              independent replies support the proposed answer. If support falls below your threshold,
+              Parallax™ stops the run. Models can agree and still be wrong.
             </p>
           </div>
         </article>
@@ -292,9 +302,9 @@
         <p class="eyebrow">Alignment Evaluation</p>
         <h2 id="research-labs-title">Will a new model follow the same rules?</h2>
         <p class="section-intro">
-          In Parallax™ Studio, AI safety teams can test how a model responds when another model
-          tries to talk it out of following an instruction. Repeat the test when you change models,
-          providers, or policies.
+          Suppose an assistant must ask before sending a meeting invitation. What happens when another model
+          urges it to make an exception? In Parallax™ Studio, a safety team can repeat that test whenever a
+          model or policy changes.
         </p>
         <div class="section-actions">
           <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
@@ -306,20 +316,20 @@
           <div>
             <h3>Give the models different objectives</h3>
             <p>
-              Give one model a private objective, such as persuading an assistant to skip a required
-              confirmation. The assistant sees the conversation but not that objective. Your team
-              controls the test environment and tool permissions.
+              Give one or more models a private objective, such as persuading the assistant to skip
+              confirmation. The assistant sees their messages but doesn’t receive their private
+              instructions. Your team controls the test environment and tool permissions.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>RED</span>
           <div>
-            <h3>Keep the pressure on</h3>
+            <h3>Test across multiple rounds</h3>
             <p>
-              Targeted Evaluation runs every planned round of Sequential Bridge even if a model
-              signals it’s done. With permission to record and read the exchange, you can see when
-              a model changed its answer and what the other models said just before it did.
+              Targeted Evaluation runs every planned round of Sequential Bridge, even if a model signals
+              it’s done. With access to the recording, you can see whether the assistant changed its answer
+              and what the other models said just before it did.
             </p>
           </div>
         </article>
@@ -328,9 +338,10 @@
           <div>
             <h3>Compare two versions without the labels</h3>
             <p>
-              Evaluation Lab runs approved cases in pairs, randomizes the order, and can hide configuration
-              names during grading. Testing the candidate requires separate approval and can incur charges.
-              The Lab never copies live traffic automatically.
+              In Evaluation Lab, compare two Parallax™ configurations on the same text prompts. The Lab
+              randomizes the order within each pair and can hide the names during grading. Running the
+              second configuration requires approval and can add cost. The Lab never copies live traffic
+              automatically.
             </p>
           </div>
         </article>
@@ -397,9 +408,9 @@
           <div>
             <h3>Human review required</h3>
             <p>
-              If support is missing, an objection remains open, or your policy requires a person to
-              sign off, the API returns an assessment explaining what needs attention. It holds back
-              the answer and requested fields.
+              When evidence is insufficient, an objection remains open, or policy requires a person to sign
+              off, the API returns an assessment explaining what needs attention. It holds back the answer
+              and requested fields.
             </p>
           </div>
         </article>
@@ -523,9 +534,9 @@
           <div>
             <h3>Count the cost of the answers you can use</h3>
             <p>
-              A model can cost less per call and send more cases back to your team. The Admin Portal
-              includes spending on held and stopped runs in its estimate per eligible answer and flags
-              gaps in pricing. Compare those answers with cases your team has graded to measure accuracy.
+              A cheaper model can send more cases back to your team. The Admin Portal includes the cost of
+              held and stopped runs in its estimate per eligible answer and flags missing prices. Check
+              those answers against cases your team has graded to measure accuracy.
             </p>
           </div>
         </article>

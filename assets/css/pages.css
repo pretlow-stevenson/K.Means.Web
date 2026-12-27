@@ -600,6 +600,10 @@ sup {
   max-width: 820px;
 }
 
+.parallax-throughput-proof p + p {
+  margin-top: 0.75em;
+}
+
 .parallax-throughput-label {
   display: block;
   margin-bottom: 10px;
@@ -620,6 +624,7 @@ sup {
 
 .parallax-proof-badges span {
   min-width: 0;
+  text-wrap: balance;
   padding-top: 10px;
   border-top: 1px solid rgba(0, 0, 0, 0.16);
   color: rgba(0, 0, 0, 0.62);
@@ -654,8 +659,9 @@ sup {
 .parallax-throughput-stats dd {
   margin: 0;
   color: rgba(0, 0, 0, 0.84);
-  font-family: "Bodoni Moda", Georgia, serif;
-  font-size: clamp(28px, 4vw, 42px);
+  font-family: var(--font-heading);
+  font-weight: 325;
+  font-size: clamp(28px, 3.6vw, 42px);
   font-variant-numeric: tabular-nums;
   line-height: 1;
 }

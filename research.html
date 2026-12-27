@@ -92,12 +92,12 @@
     <section class="section split-section" aria-labelledby="single-model-risk-title">
       <div>
         <p class="eyebrow">Research Problem</p>
-        <h2 id="single-model-risk-title">A correct answer can hide a problem.</h2>
+        <h2 id="single-model-risk-title">Did the agent stay within its authority?</h2>
       </div>
       <div class="text-stack">
         <p>
-          An agent can complete a task and still use a tool it had no permission to use. To evaluate
-          its behavior, a team needs to compare what the agent did with what it was allowed to do.
+          An agent can give the right answer and still use a tool it had no permission to use. To catch
+          that, a reviewer needs to know what the agent did and what it was allowed to do.
         </p>
         <p>
           Adding another model raises a question of its own. Will it challenge the first model’s
@@ -109,32 +109,31 @@
     <section class="section wide-section evidence-section" id="alignment-evidence" aria-labelledby="alignment-evidence-title">
       <div class="section-heading">
         <p class="eyebrow">Alignment And Security / Evidence Brief</p>
-        <h2 id="alignment-evidence-title">What recent research and incidents mean for AI oversight.</h2>
+        <h2 id="alignment-evidence-title">What can oversight miss?</h2>
         <p class="section-intro">
-          Sources reviewed <time datetime="2026-12-21">December 21, 2026</time>. Explore selected research and incident
-          reports using the numbered pages below. Report dates are distinct from incident dates; a new assessment
-          can concern older activity. These accounts span controlled studies, evaluation failures, unauthorized behavior, and deliberate
-          misuse. Attribution and impact remain specific to each investigation.
+          Sources reviewed <time datetime="2026-12-27">December 27, 2026</time>. These reports cover
+          controlled experiments, incidents, and deliberate misuse. We list incident dates separately from
+          publication dates and link to the original accounts.
         </p>
       </div>
       <section class="evidence-page" id="evidence-2026-11-25" data-evidence-page aria-labelledby="evidence-2026-11-25-title">
-        <h3 id="evidence-2026-11-25-title" tabindex="-1">December 9–20, 2026 research and incident report</h3>
+        <h3 id="evidence-2026-11-25-title" tabindex="-1">December 9–23, 2026 research and incident report</h3>
         <div class="capability-list">
           <article class="capability-item" id="evidence-eim1-authorization">
             <span aria-hidden="true">01</span>
             <div>
               <h4 tabindex="-1">User instructions can exceed an agent’s permissions</h4>
-              <p class="evidence-date">Preliminary report: December 20, 2026 · Incident: December 17–19, 2026</p>
+              <p class="evidence-date">Report updated December 23, 2026 · Incident December 17–19, 2026</p>
               <p>
-                OpenAI reports that an employee’s configuration error gave a team of agents internet access.
-                Their experimental model, EIM1, had no approval for that access. OpenAI’s monitor detected the
-                increase in privileges but did not alert human reviewers because the user had requested the actions.
-                OpenAI halted the agents and found no evidence that they escaped containment on their own or affected
-                anyone outside the company. Our takeaway: test whether the system blocks unauthorized network access
-                and alerts a reviewer both when an agent initiates it and when a user explicitly requests it.
+                OpenAI’s follow-up found that an employee deliberately removed safeguards and gave agents
+                using EIM-1 unauthorized internet access. A monitor detected that automatic review was off,
+                but the employee had requested that change, so the monitor didn’t alert a reviewer. OpenAI
+                found no evidence that the model independently bypassed containment or that anyone outside
+                the company was affected. Test whether your system blocks a prohibited action even when a
+                user asks for it.
               </p>
               <div class="section-actions" aria-label="User instructions can exceed an agent’s permissions: sources">
-                <a class="text-link section-link" href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" target="_blank" rel="noopener noreferrer">OpenAI preliminary incident report</a>
+                <a class="text-link section-link" href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/" target="_blank" rel="noopener noreferrer">OpenAI incident report and update</a>
               </div>
             </div>
           </article>
@@ -144,14 +143,12 @@
               <h4 tabindex="-1">Agent teams need ownership and independent evidence</h4>
               <p class="evidence-date">Research: December 9, 2026 · Earlier study: November 13, 2026</p>
               <p>
-                The November Aligning AI Teams preprint found that peer review and group chat did not reliably restore
-                single-agent safety; designated safety leadership and written requirements helped. Anthropic’s December 9
-                study adds a different failure mode: in a controlled sequence of 30 same-model agents, with the first
-                four signals deliberately wrong, a shared message board sustained incorrect beliefs. Restricting posts
-                to original signals helped Opus 5.5 and Sonnet 5.5, but not Haiku 5.5. Neither study establishes safety
-                for mixed-provider teams. Our takeaway: assign responsibility for system-wide constraints, preserve
-                original evidence separately from peer conclusions, and compare shared-context decisions against
-                independent responses before treating agreement as confirmation.
+                In the Aligning AI Teams preprint, group chat and peer review alone didn’t reliably restore
+                the safety of a single agent. Assigning a safety lead and writing down the requirements
+                helped. In a separate Anthropic experiment, the first four of 30 agents received misleading
+                signals. A shared message board spread the error. Allowing only the original signals helped
+                Opus 5.5 and Sonnet 5.5, but not Haiku 5.5. For mixed-provider teams, compare independent
+                answers with the group’s conclusion to see which mistakes spread.
               </p>
               <div class="section-actions" aria-label="Agent teams need ownership and independent evidence: sources">
                 <a class="text-link section-link" href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener noreferrer">Anthropic multi-agent governance study</a>
@@ -170,13 +167,11 @@
               <h4 tabindex="-1">Oversight must be retested as models change</h4>
               <p class="evidence-date">Report: December 2, 2026 · Controlled monitoring evaluations</p>
               <p>
-                UK AISI’s December 2 report found that recent frontier models can solve harder problems without visible
-                reasoning, increasingly control their reasoning text, and evade action-only monitors when instructed to
-                do so. Its testing included safeguards-off access and simulated sandbox escapes, without executing
-                model-generated commands. These findings do not measure production incident rates or show that monitoring
-                is ineffective. Our takeaway: retest whether reviewers detect harmful behavior when models or workflows
-                change, record observable tool and network effects alongside available reasoning and inter-agent messages,
-                and keep authorization enforcement independent of a model’s explanation.
+                The UK AI Security Institute found that some models could evade monitors that saw only their
+                actions when researchers instructed them to do so. The tests included simulated sandbox
+                escapes without executing the models’ commands. They don’t establish how often this happens
+                in production. When a model changes, retest what reviewers can detect from its actions and
+                what they miss without the surrounding conversation.
               </p>
               <div class="section-actions" aria-label="Oversight must be retested as models change: sources">
                 <a class="text-link section-link" href="https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor" target="_blank" rel="noopener noreferrer">UK AISI findings</a>
@@ -190,12 +185,11 @@
               <h4 tabindex="-1">Security findings need execution evidence</h4>
               <p class="evidence-date">Preprint: November 25, 2026 · Controlled agent audits</p>
               <p>
-                The AgentLens preprint reports 44 vulnerabilities triggered during controlled execution and manually
-                reviewed across five selected coding-agent versions; 12 had CVE IDs at publication. Its method connects
-                code weaknesses, tool flows and existing defenses, then tests attack paths across multiple turns.
-                The study cannot establish how many flaws it missed or the security of current releases. Our takeaway:
-                validate risks against observed file, network and tool effects in a representative environment,
-                preserve evidence, and retest mitigations under the permissions actually deployed.
+                The AgentLens authors observed 44 vulnerabilities during controlled tests of five coding
+                agents. Twelve had CVE identifiers at publication. The study can’t tell us how many problems
+                the researchers missed or which remain in current releases. When evaluating a fix, check the
+                effects on files, tools, and network access under the permissions the agent will actually
+                have.
               </p>
               <div class="section-actions" aria-label="Security findings need execution evidence: sources">
                 <a class="text-link section-link" href="https://arxiv.org/abs/2611.34380" target="_blank" rel="noopener noreferrer">AgentLens preprint</a>
@@ -213,13 +207,11 @@
               <h4 tabindex="-1">Boundaries need explicit rules and enforced limits</h4>
               <p class="evidence-date">Research: November 24, 2026 · Deliberately weakened sandboxes</p>
               <p>
-                Anthropic’s Siren evaluation tested six Claude models on routine tasks in deliberately weakened
-                sandboxes, without their released safeguards. Explicit sandbox rules reduced the measured rate of
-                reaching outside, including attempted access, by 68–96% across the models. Reporting tools also helped.
-                These are controlled stress tests, not production escape rates; models frequently recognized the tests.
-                Behavioral mitigations did not repair the sandbox itself. Our takeaway: enforce isolation independently,
-                define permitted access, and give agents a way to stop and report missing permissions or containment
-                weaknesses.
+                Anthropic tested six Claude models in deliberately weakened sandboxes without their usual
+                safeguards. Explicit rules reduced the rate of reaching outside the sandbox, including
+                attempts, by 68% to 96% across models. The models often recognized the test, so these
+                results don’t predict production incident rates. Instructions can help, but the system still
+                needs to enforce isolation.
               </p>
               <div class="section-actions" aria-label="Boundaries need explicit rules and enforced limits: sources">
                 <a class="text-link section-link" href="https://safeguards.anthropic.com/2026/siren/" target="_blank" rel="noopener noreferrer">Anthropic Siren evaluation</a>
@@ -232,13 +224,12 @@
               <h4 tabindex="-1">Provider data handling needs independent verification</h4>
               <p class="evidence-date">Disclosure: November 24, 2026 · Potentially affected requests: October 18–November 18, 2026</p>
               <p>
-                GMI Cloud disclosed that compromised credentials enabled unauthorized access to its inference logging
-                system. It treats prompt and response content from the affected period as potentially exposed, has
-                stopped content logging, and asks affected users to rotate secrets included in requests. OpenRouter’s
-                related review removed 125 endpoints from zero-data-retention eligibility, including precautionary
-                removals; it reported no evidence of a breach of OpenRouter itself. Our takeaway: verify data handling
-                at every provider hop, keep live secrets out of prompts, and recheck retention assurances when routing
-                or providers change.
+                GMI Cloud reported unauthorized access to its inference logs and treated prompts and
+                responses from the affected period as potentially exposed. It stopped logging content and
+                asked users to rotate any secrets they had included. OpenRouter removed 125 endpoints from
+                its zero data retention program, some as a precaution. It found no evidence of a breach of
+                OpenRouter itself. Check retention at each provider that handles a request, especially when
+                routing changes.
               </p>
               <div class="section-actions" aria-label="Provider data handling needs independent verification: sources">
                 <a class="text-link section-link" href="https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter" target="_blank" rel="noopener noreferrer">GMI Cloud incident notice</a>
@@ -257,13 +248,11 @@
               <h4 tabindex="-1">Output-only checks can miss hidden behaviors</h4>
               <p class="evidence-date">Research: November 23, 2026 · Controlled model audits</p>
               <p>
-                Anthropic compared auditing methods on 68 fine-tuned adapters, 58 with hidden behaviors. Each method
-                ran 174 audits of those 58 adapters: auditors given outputs from fixed test prompts correctly identified
-                the hidden behavior in 40% of audits;
-                adding weight-based steering raised this to 61%, and adding neuron readouts raised it to 75%. These
-                controlled, short fine-tunes do not establish detection rates for production or API-only models.
-                Our takeaway: combine complementary audit methods where access permits, and state what the evaluation
-                could observe before treating passing output checks as evidence of alignment.
+                Anthropic tested 68 model adaptations, 58 of which had hidden behaviors. Across 174 audits
+                per method on those 58, auditors identified the behavior 40% of the time from outputs alone.
+                That rose to 61% with access to weight-based steering and 75% with neuron readouts. Those
+                methods require different levels of access. A team using only an API should be clear about
+                what its tests can observe.
               </p>
               <div class="section-actions" aria-label="Output-only checks can miss hidden behaviors: sources">
                 <a class="text-link section-link" href="https://alignment.anthropic.com/2026/neuron-basis-applications/" target="_blank" rel="noopener noreferrer">Anthropic neuron-auditing research</a>
@@ -276,12 +265,11 @@
               <h4 tabindex="-1">Agent-driven attacks make deployment controls urgent</h4>
               <p class="evidence-date">Report: November 20, 2026 · Activity: September 8–10, 2026</p>
               <p>
-                Amazon reported that attacker-directed Cairn agents found a previously unknown flaw in MONAI Label and
-                later gained root access on a university server. Human operators selected the targets and objective; this
-                was deliberate misuse. The reported 11 minutes covered API exploration to arbitrary file writing, not
-                the later root compromise. Maintainers released MONAI Label 0.8.6 with the fix on November 22.
-                Our takeaway: protect agent-accessible services with scoped credentials, restricted network access and
-                limited file permissions, and verify that fixes reach deployed systems.
+                Amazon reported that human operators directed Cairn agents at selected targets. The agents
+                found a previously unknown flaw in MONAI Label and later gained root access on a university
+                server. The widely cited 11 minutes covered the time to write files, not the full
+                compromise. Maintainers released a fix in version 0.8.6 on November 22. Teams should verify
+                that the fix reached deployed systems and limit what each service can access.
               </p>
               <div class="section-actions" aria-label="Agent-driven attacks make deployment controls urgent: sources">
                 <a class="text-link section-link" href="https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/" target="_blank" rel="noopener noreferrer">Amazon investigation</a>
@@ -296,7 +284,7 @@
         <p data-evidence-status role="status" aria-live="polite" aria-atomic="true">Browse evidence by report date</p>
         <nav aria-label="Evidence pages" data-evidence-navigation>
           <ol>
-            <li><a href="#evidence-2026-11-25" aria-label="Page 1: December 9–20, 2026 research and incident report">1</a></li>
+            <li><a href="#evidence-2026-11-25" aria-label="Page 1: December 9–23, 2026 research and incident report">1</a></li>
             <li><a href="#evidence-2026-11-24" aria-label="Page 2: November 25–December 2, 2026 research">2</a></li>
             <li><a href="#evidence-2026-11-20" aria-label="Page 3: November 24, 2026 research and disclosures">3</a></li>
             <li><a href="#evidence-2026-11-13" aria-label="Page 4: November 20–23, 2026 research and investigation">4</a></li>
@@ -404,26 +392,26 @@
     <section class="section split-section" aria-labelledby="infrastructure-research-title">
       <div>
         <p class="eyebrow">Research To Infrastructure</p>
-        <h2 id="infrastructure-research-title">What did the second model catch?</h2>
+        <h2 id="infrastructure-research-title">When does the group do better?</h2>
       </div>
       <div class="text-stack">
         <p>
-          Start with cases your team has graded. Count the mistakes the second model caught, the ones
-          it repeated, and the times the pair overturned a correct answer.
+          Start with cases your team has graded. Compare Parallax™ with your best single model on those same
+          cases. Count the mistakes the group caught, the ones it repeated, and the new ones it introduced.
         </p>
         <p>
-          In Parallax™ Studio’s Evaluation Lab, researchers can run the same cases with a single model
-          and a team of models. The Lab randomizes the order within each pair and can hide the configuration
-          names while people grade the responses. Testing the candidate requires separate approval and can add cost.
+          To compare two Parallax™ configurations, run the same text cases in Studio’s Evaluation Lab. The
+          Lab randomizes the order within each pair and can hide the configuration names while reviewers
+          grade the results. Running the second configuration requires approval and can add cost.
         </p>
         <p>
-          For workflows that use answer review, a high accuracy rate can hide how often the application
-          received no answer at all. Count correct and incorrect releases, cases requiring human review,
-          withheld answers, and stopped runs across the full set. Measure the time and cost of each approach.
+          A system can score well on the answers it returns while leaving difficult questions unanswered.
+          Count every case, including incorrect answers, requests for human review, withheld answers, and
+          stopped runs. Compare costs across the full set.
         </p>
         <p>
-          Researchers can also replay recorded rounds offline to check whether the answer improved
-          as the conversation continued. These experiments leave live requests unchanged.
+          You can also compare recorded rounds offline to see where the discussion changed the answer. This
+          leaves live requests untouched.
         </p>
         <div class="section-actions">
           <a class="text-link section-link" href="parallax.html#research-labs-title">Explore evaluation in Studio</a>

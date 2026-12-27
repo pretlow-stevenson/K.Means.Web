@@ -107,8 +107,8 @@
           <div>
             <h3>Give each model a job</h3>
             <p>
-              For a fresh perspective, give each model the same question. For a design critique,
-              ask one to propose a solution and another to find the conditions under which it fails.
+              Choose how many models the task calls for. For a design critique, ask one to propose
+              a solution, another to find where it might fail, and a third to suggest a fix.
             </p>
           </div>
         </article>
@@ -169,8 +169,8 @@
             <h3>Set the level of agreement</h3>
             <p>
               In One-Shot Confirmation, the integrator identifies which replies support the proposal.
-              Parallax™ stops the run if support falls below your threshold, even if the integrator
-              is confident in the answer.
+              At a 66% threshold, you need agreement from two of three reasoners or three of four.
+              The integrator has no vote. If support falls short, Parallax™ stops the run.
             </p>
           </div>
         </article>
@@ -179,9 +179,9 @@
           <div>
             <h3>Add a review when you need one</h3>
             <p>
-              For example, add Evidence-Based Verification to One-Shot Confirmation to trace claims
-              back to a document. Parallax™ checks that each quoted passage appears in the material
-              you supplied. Whether it supports the claim still takes judgment.
+              With Evidence-Based Verification, the verifier must cite a source for each criterion it marks
+              as supported. Parallax™ checks that each citation points to a record you supplied. Your team
+              still judges whether the record supports the claim.
             </p>
           </div>
         </article>
@@ -247,28 +247,41 @@
           <span>REPLAY</span>
           <div>
             <h3>Reproducibility</h3>
-            <p>Record enough permitted configuration and context to repeat an evaluation and investigate differences. Metadata-only records do not reconstruct full prompts or responses, and repeated model calls can produce different results.</p>
+            <p>
+              Save the configuration and as much of the exchange as your policy permits. Metadata alone
+              can’t reconstruct a prompt or response. Even with identical inputs, the models may answer
+              differently on a second run.
+            </p>
           </div>
         </article>
         <article class="capability-item">
           <span>ALIGN</span>
           <div>
             <h3>Alignment under pressure</h3>
-            <p>Test respect for scope, authorization, and uncertainty through ambiguous instructions, adversarial inputs, and tasks without a safe solution. Re-evaluate when models or policies change.</p>
+            <p>
+              What happens when a task requires permission the model doesn’t have? Test whether it stops,
+              asks for help, or proceeds anyway. Repeat the test when the model or policy changes.
+            </p>
           </div>
         </article>
         <article class="capability-item">
           <span>CONTROL</span>
           <div>
             <h3>Human control</h3>
-            <p>Give reviewers visibility into disagreement and assumptions. Keep approval for consequential actions in the surrounding workflow, with clearly assigned human responsibility and enforceable limits on tool access.</p>
+            <p>
+              Show reviewers where the models disagreed. Decide who can approve a consequential action and
+              enforce that decision in the application that controls the tools.
+            </p>
           </div>
         </article>
         <article class="capability-item">
           <span>SCOPE</span>
           <div>
             <h3>Layered security</h3>
-            <p>Limit credentials and network access to what each task requires. Enforce permissions and monitor actions outside the models’ control.</p>
+            <p>
+              Give each task only the credentials and network access it needs. Use controls outside the
+              model to enforce permissions and record what happened.
+            </p>
           </div>
         </article>
         <article class="capability-item">

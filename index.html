@@ -53,7 +53,7 @@
           "url": "https://kmeans.ai/parallax.html",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Cloud",
-          "description": "A cloud API that lets applications, workflows, and AI agents use multiple models to solve a problem together, combine independent answers, or check for agreement.",
+          "description": "An API for multi-model reasoning in your Azure environment. Parallax combines independent answers, checks agreement, or lets models debate a proposal.",
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         },
         {
@@ -63,7 +63,7 @@
           "url": "https://kmeans.ai/maestro.html",
           "applicationCategory": "DeveloperApplication",
           "operatingSystem": "macOS, Windows, Linux",
-          "description": "A local command-line workspace for provider-flexible, human-directed shared-context multi-model reasoning.",
+          "description": "A command-line tool for guiding a conversation between AI models from different providers and saving the exchange.",
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         },
         {
@@ -200,13 +200,12 @@
         </div>
         <div class="product-copy">
           <p>
-            Give two models an office floor plan. Ask one to fit six desks in the room and the other
-            to check whether there’s still enough space to open the door.
+            Six desks fit on the floor plan. Can you still open the door? Ask one model to lay out the
+            desks, another to check the door clearance, and a third to make sure everyone can reach a seat.
           </p>
           <p>
-            You can try that kind of multi-model reasoning in your terminal with Maestro™ or build
-            it into your software with the Parallax™ API. Both support models from Anthropic, OpenAI,
-            and Google, as well as other providers with compatible APIs.
+            Try it in your terminal with Maestro™. With the Parallax™ API, a design app could flag the desk
+            that blocks the door and suggest where to move it.
           </p>
           <div class="suite-list" aria-label="Symphony products">
             <article class="suite-item suite-item-with-preview">
@@ -220,11 +219,11 @@
                 <ul class="suite-feature-list" aria-label="Maestro™ capabilities">
                   <li>Local console workflow</li>
                   <li>Shared-context sessions</li>
-                  <li>Frontier-model evaluation</li>
+                  <li>Model comparisons</li>
                   <li>Models from multiple providers</li>
-                  <li>Role and context control</li>
-                  <li>Multimodal inputs</li>
-                  <li>Reasoning traces</li>
+                  <li>Custom roles</li>
+                  <li>Experimental file attachments</li>
+                  <li>Session transcripts</li>
                 </ul>
               </div>
               <div class="section-actions suite-actions-with-preview" aria-label="Maestro™ links">
@@ -236,7 +235,7 @@
                 >View on GitHub</a>
                 <a class="text-link section-link" href="maestro.html">Learn about Maestro™</a>
                 <a class="text-link section-link" href="linguistic-bridge.html#demos">View Maestro™ demos</a>
-                <a class="suite-preview" href="maestro.html" aria-label="View Symphony Maestro™ recorded examples">
+                <a class="suite-preview" href="maestro.html" aria-label="Learn about Maestro™">
                   <picture>
                     <source type="image/webp" srcset="assets/images/maestro-light-preview-320.webp 320w, assets/images/maestro-light-preview-640.webp 640w" sizes="(max-width: 560px) 280px, 300px" />
                     <img
@@ -257,9 +256,9 @@
                 <p class="suite-kicker">Cloud</p>
                 <h3>Symphony Parallax™</h3>
                 <p>
-                  Run Parallax™ in your own Azure environment. Your application can ask models to
-                  reason together, combine independent findings, or check how many models support
-                  a proposed answer.
+                  Run Parallax™ in your own Azure environment. Choose how many models work on a problem and
+                  whether they debate it or answer independently. One model, the integrator, combines their
+                  findings or checks for agreement.
                 </p>
                 <ul class="suite-feature-list" aria-label="Parallax™ capabilities">
                   <li>Sequential Bridge reasoning</li>
@@ -301,9 +300,8 @@
       </div>
       <div>
         <p>
-          Linguistic Bridge™ is the protocol behind our shared conversations. It lets a model from one
-          provider read another model’s proposal, challenge a specific assumption, and explain what
-          it would change. The original author can then revise its answer or defend it.
+          Linguistic Bridge™ lets models from different providers respond directly to one another. When one
+          model questions an assumption, the model that made it can explain its choice or revise its answer.
         </p>
         <a class="text-link section-link" href="linguistic-bridge.html">Explore Linguistic Bridge™</a>
       </div>
@@ -351,8 +349,8 @@
       </div>
       <div>
         <p>
-          Tell us what you’re building and where a single model falls short. We’ll help you explore
-          whether a different combination of models could do better.
+          Describe a case your best model got wrong. We’re looking for pilot teams to test what other models
+          catch, what they miss, and whether the difference is worth the cost.
         </p>
         <div class="hero-actions" aria-label="Contact and product links">
           <a class="button primary" href="about.html#contact-title">Start a conversation</a>

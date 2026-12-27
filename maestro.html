@@ -8,7 +8,7 @@
   <title>Symphony Maestro™ | Local Multi-Model Reasoning Workspace | K MEANS AI</title>
   <meta
     name="description"
-    content="Symphony Maestro™ is the K MEANS AI local command-line workspace for portable, provider-flexible, human-directed shared-context multi-model reasoning through Linguistic Bridge™."
+    content="Guide a conversation between AI models in your terminal. Assign roles, challenge an answer, and save the session with Symphony Maestro™."
   />
   <meta name="theme-color" content="#f7f7f5" />
   <link rel="canonical" href="https://kmeans.ai/maestro.html" />
@@ -17,7 +17,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="K MEANS AI" />
   <meta property="og:title" content="Symphony Maestro™ | Local Multi-Model Reasoning Workspace | K MEANS AI" />
-  <meta property="og:description" content="A portable, provider-flexible command-line workspace for human-directed shared-context multi-model reasoning." />
+  <meta property="og:description" content="Ask several AI models the same question, follow their exchange, and step in with a question of your own." />
   <meta property="og:url" content="https://kmeans.ai/maestro.html" />
   <meta property="og:image" content="https://kmeans.ai/assets/images/kmeans-social-card.png" />
   <meta property="og:image:width" content="1200" />
@@ -43,7 +43,7 @@
           "url": "https://kmeans.ai/maestro.html",
           "applicationCategory": "DeveloperApplication",
           "operatingSystem": "macOS, Windows, Linux",
-          "description": "A local command-line workspace for portable, provider-flexible, human-directed shared-context multi-model reasoning through Linguistic Bridge.",
+          "description": "A command-line tool for guiding a conversation between AI models from different providers and saving the exchange.",
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         }
       ]
@@ -95,13 +95,12 @@
     <section class="page-hero page-hero-with-art page-hero-maestro" aria-labelledby="maestro-title">
       <div class="page-hero-copy">
         <p class="eyebrow">Symphony Maestro™</p>
-        <h1 id="maestro-title">The console workspace for multi-model reasoning.</h1>
+        <h1 id="maestro-title">Guide a conversation between AI models.</h1>
         <p>
-          Symphony Maestro™ brings Linguistic Bridge™ into a local, human-directed command-line environment. It gives
-          operators a shared reasoning space where multiple models can respond, critique, repair, and converge without
-          being reduced to isolated chat windows.
+          Ask several models a question from your terminal. Give each a role and follow the exchange. When
+          you spot an assumption worth challenging, jump in and ask about it.
         </p>
-        <a class="text-link page-hero-link" href="linguistic-bridge.html#demos">See Maestro™ in motion</a>
+        <a class="text-link page-hero-link" href="linguistic-bridge.html#demos">Watch a Maestro™ session</a>
       </div>
       <div class="page-hero-art page-hero-sketch hero-art-maestro" aria-hidden="true">
         <picture>
@@ -115,13 +114,11 @@
       <div class="maestro-product-intro">
         <div class="section-heading">
           <p class="eyebrow">Product View</p>
-          <h2 id="console-workspace-title">The console stays close to the reasoning.</h2>
+          <h2 id="console-workspace-title">What would make you change your answer?</h2>
           <p class="section-intro">
-            Symphony Maestro™ turns the terminal into a live collaboration room for AI reasoning. Powered by Linguistic Bridge™, a
-            single session can hold multiple models in shared context as they build on each other, challenge weak assumptions,
-            and move toward a defensible answer. That participant group can span native Anthropic, OpenAI, and Google adapters,
-            with additional providers available through OpenAI-compatible API endpoints when their capabilities fit the work.
-            The experience stays intentionally spare: less dashboard, more reasoning in motion.
+            Try asking the models to plan a product launch. One proposes a date. Another points out that the
+            plan leaves no time to fix a failed test. Ask the first model what it would change and which
+            parts of the schedule still hold.
           </p>
         </div>
         <figure class="maestro-product-pet" aria-hidden="true">
@@ -141,7 +138,7 @@
             src="assets/images/maestro-console-window-actual.png"
             width="2372"
             height="1364"
-            alt="K Means AI Maestro™ terminal window showing the Maestro™ header, configured models, compact settings, documentation link, and a terminal prompt"
+            alt="Maestro™ terminal showing the configured models, settings, documentation link, and command prompt"
             loading="lazy"
             decoding="async"
           />
@@ -151,19 +148,17 @@
 
     <section class="section split-section" aria-labelledby="local-title">
       <div>
-        <p class="eyebrow">Local Reasoning</p>
-        <h2 id="local-title">Human-guided collaboration from the console.</h2>
+        <p class="eyebrow">Local Console</p>
+        <h2 id="local-title">What runs on your machine?</h2>
       </div>
       <div class="text-stack">
         <p>
-          Symphony Maestro™ is the local side of the Symphony suite. It lets a human operator conduct shared-context multi-model
-          sessions, attach context, assign roles, enable models to respond to one another, and guide the exchange toward a
-          more defensible result.
+          Maestro™ runs in your terminal on macOS, Windows, and Linux. The console manages the session and
+          sends prompts and attachments to the providers you choose.
         </p>
         <p>
-          The experience is intentionally portable. Maestro™ can run across macOS, Windows, and Linux, giving teams a
-          consistent console workflow whether they are exploring research questions, testing model behavior, or preparing
-          repeatable reasoning patterns for larger systems.
+          Linguistic Bridge™ keeps track of who said what across providers. You can ask one model to respond
+          to a specific objection or open the question to the whole group.
         </p>
       </div>
     </section>
@@ -171,60 +166,60 @@
     <section class="section split-section" aria-labelledby="workspace-title">
       <div class="section-heading">
         <p class="eyebrow">Workspace Capabilities</p>
-        <h2 id="workspace-title">A shared room for models to reason together.</h2>
+        <h2 id="workspace-title">How to guide a session.</h2>
         <p class="section-intro">
-          When supported by the selected frontier models, Maestro™ can bring text, image, and file-backed inputs into the
-          same local N-model reasoning session.
+          Start with a question. You can also attach an image or file when every model receiving it supports
+          the format. Attachment support is experimental.
         </p>
       </div>
       <div class="capability-list">
         <article class="capability-item">
           <span>01</span>
           <div>
-            <h3>Shared-context sessions</h3>
+            <h3>Follow the conversation</h3>
             <p>
-              Bring multiple model perspectives into one shared conversation, allowing participants to read the evolving
-              context, react to each other, and improve the answer instead of producing disconnected replies in separate windows.
+              Read each reply as it comes in. If a model changes its position, look back at the exchange to
+              see which objections it addressed.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>02</span>
           <div>
-            <h3>Provider-flexible model groups</h3>
+            <h3>Choose the participants</h3>
             <p>
-              Compose local sessions from a configured participant set rather than a fixed pair, spanning native Anthropic,
-              OpenAI, and Google adapters plus compatible providers exposed through OpenAI-compatible API endpoints.
+              Mix models from Anthropic, OpenAI, and Google in one session. Other providers can join text
+              conversations through OpenAI-compatible endpoints.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>03</span>
           <div>
-            <h3>Role and context control</h3>
+            <h3>Give each model a role</h3>
             <p>
-              Shape the session by giving models distinct responsibilities, attaching relevant context, and keeping the
-              operator in control of what the group can see, challenge, and resolve.
+              Use /role to assign a job to a model. For the launch plan, one could estimate the time each
+              task takes while another checks which tasks must come first.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>04</span>
           <div>
-            <h3>Collaborative and adversarial modes</h3>
+            <h3>Challenge a proposal</h3>
             <p>
-              Use the same workspace for synthesis, critique, challenge, repair, and convergence so stronger answers can
-              emerge from structured disagreement rather than the confidence of one model.
+              Switch from brainstorming to debate with /mode debate. Use /vote to ask the group a specific
+              question, then compare the reasons behind the votes.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>05</span>
           <div>
-            <h3>Reasoning traces</h3>
+            <h3>Keep a record</h3>
             <p>
-              Preserve the useful shape of the session: what was proposed, what was challenged, where assumptions shifted,
-              and how the final synthesis became stronger than any isolated response.
+              Save a session and pick it up later, or export the conversation as text or HTML so a colleague
+              can review it.
             </p>
           </div>
         </article>
@@ -234,17 +229,16 @@
     <section class="section split-section" aria-labelledby="single-model-title">
       <div>
         <p class="eyebrow">Why Maestro™</p>
-        <h2 id="single-model-title">Single-model risk is easier to see when models reason together.</h2>
+        <h2 id="single-model-title">What did the group miss?</h2>
       </div>
       <div class="text-stack">
         <p>
-          The first answer from a single model can sound complete while hiding brittle assumptions. Maestro™ makes critique
-          visible by letting independent models test the same problem from different angles, read the shared context, and
-          challenge reasoning that would otherwise pass through unexamined.
+          If every model assumes the tests will pass, they may all agree on a date that leaves no room for a
+          delay. Try asking what would have to go wrong for the team to miss that date.
         </p>
         <p>
-          This matters in early research, product design, analysis, and complex operational work where the best result is
-          often not the first confident response, but the answer that survived critique and integration.
+          With an integrator enabled, use /synthesis now to bring the proposals together. Compare the
+          summary with the original replies. Did the concern about testing make it into the plan?
         </p>
         <div class="section-actions">
           <a
