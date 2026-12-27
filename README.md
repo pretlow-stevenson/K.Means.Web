@@ -7,13 +7,19 @@ The public K MEANS AI site is a dependency-free static website published through
 - `index.html` is the home page.
 - The remaining top-level HTML files are product, research, approach, and company pages.
 - `assets/css/site.css` contains the shared header, footer, section grid, lists, accessibility, and motion rules.
-- `assets/css/home.css` contains home-page layout and the holiday ornament presentation.
+- `assets/css/home.css` contains the home-page layout.
 - `assets/css/pages.css` contains the shared layout system for interior pages.
 - `assets/js/site-motion.js` contains shared navigation and progressive, reduced-motion-aware page animation behavior.
 - `assets/js/evidence-pages.js` and `assets/css/evidence.css` paginate the research evidence brief without changing the shared page layout.
-- `assets/js/home-holiday.js` enables the holiday treatment until **January 2, 2027 at 12:00 a.m. America/New_York (05:00 UTC)**, configured by `data-holiday-until` on the home-page visual. It loads before the ornament and snow scripts, handles pages left open at the cutoff, and restores the normal mobile layout. This is a fixed cutoff, not an annual recurrence.
-- `assets/js/home-ornaments.js` adds two draggable holiday pendulums beside the home-page logo, with a brief arrival motion once per session, keyboard controls, and reduced-motion support. It uses no external runtime and sleeps when settled or out of view. Remove its script and the `holiday-ornaments` markup to retire the seasonal interaction.
-- `assets/js/home-snow.js` adds sparse, continuous snowfall in front of the home-page logo, beneath the interactive ornaments, using 12–18 px six-armed crystals from `assets/images/holiday-snowflake.svg`. Snowfall moves independently of the ornaments. The pause control remembers the visitor's choice for the session; reduced motion hides the snow, and animation pauses while the logo or page is out of view. At the seasonal cutoff, both effects stop and release their animation work and observers.
+- `assets/js/home-midnight.js` and `assets/css/midnight.css` add the interactive New Year hero from a template in `index.html`. The normal logo and mobile layout work without JavaScript.
+
+## New Year 2027
+
+The one-time celebration uses each visitor's local clock. The countdown begins December 27, 2026. The crystal descends during the last ten seconds of December 31. At midnight, fireworks form 2027. Visitors can lift the ball to replay the drop through January 7.
+
+At **12:00 a.m. on January 8, 2027**, the regular hero returns automatically. A separate timer handles open pages even when the animation is paused or out of view. Returning to a suspended page rechecks the local date. No deployment is required at midnight.
+
+To verify the transition, use a browser test clock in the visitor's time zone. Cross midnight on both December 31 and January 7 with motion enabled, paused, and reduced. Repeat with the hero scrolled out of view. After the cutoff, confirm that the controls disappear, the original logo returns on desktop, and the visual stays hidden at 560 px and below.
 
 ## Choosing a layout
 
