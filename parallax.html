@@ -209,9 +209,13 @@
         <h3 class="parallax-throughput-label" id="cloud-title">Azure load test with 1,000 operations</h3>
         <p>
           Parallax™ completed 1,000 One-Shot Confirmation operations in 38.815 seconds of processor wall
-          time across two Azure Functions instances. For this run on Anthropic’s Custom tier, Claude Opus
-          5.6 and Claude Sonnet 5.6 answered independently. Claude Haiku 5.5 served as the integrator. At a
-          66% threshold, both reasoners had to support the answer.
+          time across two Azure Functions instances. Claude&nbsp;Opus&nbsp;5.6 and Claude&nbsp;Sonnet&nbsp;5.6
+          answered independently. Claude&nbsp;Haiku&nbsp;5.5 served as the integrator. At a 66% threshold,
+          both reasoners had to support the answer.
+        </p>
+        <p>
+          At 77.29 chat completions per second, we still had API capacity to spare on Anthropic’s
+          Custom&nbsp;tier, leaving room to explore higher throughput as we scale out.
         </p>
         <p>
           We measured throughput from the first processor start to the last completed operation,
