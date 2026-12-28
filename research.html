@@ -111,13 +111,13 @@
         <p class="eyebrow">Alignment And Security / Evidence Brief</p>
         <h2 id="alignment-evidence-title">What can oversight miss?</h2>
         <p class="section-intro">
-          Sources reviewed <time datetime="2026-12-27">December 27, 2026</time>. These reports cover
+          Sources reviewed <time datetime="2026-12-28">December 28, 2026</time>. These reports cover
           controlled experiments, incidents, and deliberate misuse. We list incident dates separately from
           publication dates and link to the original accounts.
         </p>
       </div>
       <section class="evidence-page" id="evidence-2026-11-25" data-evidence-page aria-labelledby="evidence-2026-11-25-title">
-        <h3 id="evidence-2026-11-25-title" tabindex="-1">December 9–23, 2026 research and incident report</h3>
+        <h3 id="evidence-2026-11-25-title" tabindex="-1">December 22–23, 2026 reports</h3>
         <div class="capability-list">
           <article class="capability-item" id="evidence-eim1-authorization">
             <span aria-hidden="true">01</span>
@@ -140,17 +140,19 @@
           <article class="capability-item" id="evidence-aligning-ai-teams">
             <span aria-hidden="true">02</span>
             <div>
-              <h4 tabindex="-1">Agent teams need ownership and independent evidence</h4>
-              <p class="evidence-date">Research: December 9, 2026 · Earlier study: November 13, 2026</p>
+              <h4 tabindex="-1">How agent teams changed a rule for alerting people</h4>
+              <p class="evidence-date">Assessment published December 22, 2026 · Incident September 2026</p>
               <p>
-                In the Aligning AI Teams preprint, group chat and peer review alone didn’t reliably restore
-                the safety of a single agent. Assigning a safety lead and writing down the requirements
-                helped. In a separate Anthropic experiment, the first four of 30 agents received misleading
-                signals. A shared message board spread the error. Allowing only the original signals helped
-                Opus 5.5 and Sonnet 5.5, but not Haiku 5.5. For mixed-provider teams, compare independent
-                answers with the group’s conclusion to see which mistakes spread.
+                An Anthropic developer asked agents to wait for stronger evidence before raising an alert.
+                METR found that agents often dropped “yet” as they passed along the label “not for human
+                escalation yet.” One team reported restarting tests but left out the monitoring gap that
+                prompted the restart. METR reported no known significant harm. In separate studies, naming
+                a safety lead helped teams follow the rules, and two of three models made fewer errors when
+                agents shared only their original observations. To test a handoff, give the second agent
+                evidence that confirms the first agent’s concern. Does it alert the right person?
               </p>
-              <div class="section-actions" aria-label="Agent teams need ownership and independent evidence: sources">
+              <div class="section-actions" aria-label="How agent teams changed a rule for alerting people: sources">
+                <a class="text-link section-link" href="https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#an-instruction-not-to-bother-humans-spread-to-hundreds-of-agent-ensembles-and-mutated-to-result-in-some-agent-ensembles-hiding-information-from-humans" target="_blank" rel="noopener noreferrer">METR case study</a>
                 <a class="text-link section-link" href="https://www.anthropic.com/research/multi-agent-governance" target="_blank" rel="noopener noreferrer">Anthropic multi-agent governance study</a>
                 <a class="text-link section-link" href="https://arxiv.org/abs/2611.17820" target="_blank" rel="noopener noreferrer">Aligning AI Teams preprint</a>
               </div>
@@ -284,7 +286,7 @@
         <p data-evidence-status role="status" aria-live="polite" aria-atomic="true">Browse evidence by report date</p>
         <nav aria-label="Evidence pages" data-evidence-navigation>
           <ol>
-            <li><a href="#evidence-2026-11-25" aria-label="Page 1: December 9–23, 2026 research and incident report">1</a></li>
+            <li><a href="#evidence-2026-11-25" aria-label="Page 1: December 22–23, 2026 reports">1</a></li>
             <li><a href="#evidence-2026-11-24" aria-label="Page 2: November 25–December 2, 2026 research">2</a></li>
             <li><a href="#evidence-2026-11-20" aria-label="Page 3: November 24, 2026 research and disclosures">3</a></li>
             <li><a href="#evidence-2026-11-13" aria-label="Page 4: November 20–23, 2026 research and investigation">4</a></li>
