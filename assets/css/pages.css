@@ -582,6 +582,16 @@ sup {
   margin-bottom: 10px;
 }
 
+.parallax-sdk-logos {
+  display: grid;
+  grid-template-columns: repeat(3, 46px);
+  place-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 18px;
+  filter: grayscale(1);
+}
+
 .parallax-surface-list p,
 .parallax-throughput-proof p {
   color: rgba(0, 0, 0, 0.62);
