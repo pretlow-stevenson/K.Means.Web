@@ -585,8 +585,8 @@ sup {
 .parallax-sdk-logos {
   display: grid;
   grid-template-columns: repeat(3, 46px);
-  place-items: center;
-  justify-content: center;
+  place-items: center start;
+  justify-content: start;
   gap: 16px;
   margin-top: 18px;
   filter: grayscale(1);
