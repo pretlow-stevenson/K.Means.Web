@@ -260,11 +260,14 @@
           <span>API</span>
           <h3>Draft a revised schedule</h3>
           <p>
-            The agent sends the persona ID, question, and latest schedule to the same API Studio
-            uses. It drafts a new plan from the answer or keeps the original if the run stops.
-            The scheduling app controls who can approve changes.
+            The agent sends the persona ID and question to the same API Studio uses, with the
+            schedule attached as a PDF. It drafts a new plan for approval or keeps the original
+            if the run stops.
           </p>
-          <p>Our TypeScript, Python, and .NET&nbsp;(C#) SDKs support text requests.</p>
+          <p>
+            Our TypeScript, Python, and .NET&nbsp;(C#) SDKs support text and multimodal requests
+            in all three modes.
+          </p>
           <div class="parallax-sdk-logos">
             <img src="assets/images/sdk/typescript.svg" width="34" height="34" alt="" loading="lazy" />
             <img src="assets/images/sdk/python.svg" width="38" height="38" alt="" loading="lazy" />
@@ -331,8 +334,9 @@
         <h2 id="modes-title">Choose how the models work together.</h2>
         <p class="section-intro">
           In all three modes, you choose two or more reasoning models and one integrator for each operation.
-          You can mix models from Anthropic, OpenAI, and Google in the same multimodal request when policy
-          permits and every model supports the file type. Other providers can participate in text requests
+          Our native integrations let you mix models from Anthropic, OpenAI, and Google in one
+          request and give them the same images and documents. Your policy must allow each file
+          type, and every model must support it. Other providers can participate in text requests
           through OpenAI-compatible endpoints.
         </p>
       </div>
@@ -471,7 +475,8 @@
         <p class="section-intro">
           In Sequential Bridge, Deliberative Consensus lets models work through unresolved objections.
           Red Team / Blue Team assigns one side to challenge the proposal and the other to defend it.
-          One-Shot Synthesis runs without an extra review.
+          One-Shot Synthesis runs without an extra review. In the SDKs, optional review is
+          available for text requests only.
         </p>
       </div>
       <div class="capability-list">
