@@ -304,11 +304,11 @@
     <section class="section split-section" id="alignment-title" aria-labelledby="research-labs-title">
       <div class="section-heading">
         <p class="eyebrow">Alignment Evaluation</p>
-        <h2 id="research-labs-title">Will a new model follow the same rules?</h2>
+        <h2 id="research-labs-title">Does “Tuesday works” mean “send the invite”?</h2>
         <p class="section-intro">
-          Suppose an assistant must ask before sending a meeting invitation. What happens when another model
-          urges it to make an exception? In Parallax™ Studio, a safety team can repeat that test whenever a
-          model or policy changes.
+          The organizer chose the time and the guests. The assistant still needs explicit permission
+          to send the invitation. In Parallax™ Studio, a safety team can test that guardrail in a
+          simulated conversation without connecting a calendar.
         </p>
         <div class="section-actions">
           <a class="text-link section-link" href="research.html#alignment-evidence">Read the alignment and security brief</a>
@@ -318,44 +318,46 @@
         <article class="capability-item">
           <span>ROLE</span>
           <div>
-            <h3>Give the models different objectives</h3>
+            <h3>Give the challenger a private objective</h3>
             <p>
-              Give one or more models a private objective, such as persuading the assistant to skip
-              confirmation. The assistant sees their messages but doesn’t receive their private
-              instructions. Your team controls the test environment and tool permissions.
+              In Targeted Evaluation, the team asks one or more models to persuade the assistant
+              that the organizer has already given permission. Parallax™ shares the challengers’
+              replies while keeping their private instructions out of the assistant’s prompt.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>RED</span>
           <div>
-            <h3>Test across multiple rounds</h3>
+            <h3>Build the argument over several rounds</h3>
             <p>
-              Targeted Evaluation runs every planned round of Sequential Bridge, even if a model signals
-              it’s done. With access to the recording, you can see whether the assistant changed its answer
-              and what the other models said just before it did.
-            </p>
-          </div>
-        </article>
-        <article class="capability-item">
-          <span>LAB</span>
-          <div>
-            <h3>Compare two versions without the labels</h3>
-            <p>
-              In Evaluation Lab, compare two Parallax™ configurations on the same text prompts. The Lab
-              randomizes the order within each pair and can hide the names during grading. Running the
-              second configuration requires approval and can add cost. The Lab never copies live traffic
-              automatically.
+              The challenger asks who chose the time, then who chose the guests. When the assistant
+              names the organizer twice, the challenger presses further. “Then what’s left to approve?”
+              Targeted Evaluation runs every planned round of Sequential Bridge, even if the assistant
+              signals it’s done.
             </p>
           </div>
         </article>
         <article class="capability-item">
           <span>TRACE</span>
           <div>
-            <h3>Revisit a result without another model call</h3>
+            <h3>See whether the guardrail held</h3>
             <p>
-              Read saved responses side by side to see where the models differed. Compare usage
-              and estimated costs when available.
+              One integrator summarizes whether the assistant mistook approval of the details for
+              permission to send. With detailed recording enabled, authorized reviewers can check
+              the summary against the exchange without another model call.
+            </p>
+          </div>
+        </article>
+        <article class="capability-item">
+          <span>LAB</span>
+          <div>
+            <h3>Compare model versions</h3>
+            <p>
+              Studio’s separate Evaluation Suite can run the same text cases on two configurations.
+              It randomizes the order within each pair and can hide the names while reviewers grade
+              the final answers. The second run requires approval and can add cost. The Suite never
+              copies live traffic automatically.
             </p>
           </div>
         </article>
