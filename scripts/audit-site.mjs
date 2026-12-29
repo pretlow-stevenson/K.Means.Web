@@ -16,7 +16,7 @@ const primaryPages = new Set([
 ]);
 const structuredPageEntities = new Map([
   ['index.html', 'https://kmeans.ai/#organization'],
-  ['linguistic-bridge.html', 'https://kmeans.ai/linguistic-bridge.html#software'],
+  ['linguistic-bridge.html', 'https://kmeans.ai/linguistic-bridge.html#protocol'],
   ['maestro.html', 'https://kmeans.ai/maestro.html#software'],
   ['parallax.html', 'https://kmeans.ai/parallax.html#software']
 ]);

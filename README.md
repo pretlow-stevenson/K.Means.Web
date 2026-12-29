@@ -51,6 +51,8 @@ The audit verifies local links and fragments, responsive image references and in
 
 Keep research and incident summaries with primary-source links in `research.html`. Each `data-evidence-page` section holds two briefs; keep no more than eight active briefs, add new groups above older groups, and update the numbered navigation and its descriptive labels. Consolidate follow-ups instead of duplicating incidents. Move retired coverage to `research-archive.html`, grouped by report year and month, newest months first. Retain each brief's source-review and archive context. Keep just one visible “Browse the research archive” link on the Research page. Preserve retired group, heading, and article IDs as empty spans inside its `data-evidence-archive` container and as matching targets on the archive page. The script forwards old bookmarks directly to those archive targets; without JavaScript, they land at the shared archive link. Do not add per-report archive links to the Research page. Label report or assessment dates separately from incident dates, and update the sources-reviewed date only after reviewing the evidence alongside a substantive change.
 
+The numbered links appear in browser history. Keep each group ID and heading ID with the reports they identify, even when the page number changes. Give new groups fresh IDs and use the article ID when sharing a specific report.
+
 The script derives the current page and counts from those sections. All briefs remain readable without JavaScript and when printing. Before publishing pagination changes, check direct group and article links, Back/Forward, keyboard focus, mobile layout, and the existing navigation dropdowns.
 
 ## Asset Guidelines

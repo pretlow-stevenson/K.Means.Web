@@ -67,14 +67,11 @@
           "publisher": { "@id": "https://kmeans.ai/#organization" }
         },
         {
-          "@type": "SoftwareApplication",
-          "@id": "https://kmeans.ai/linguistic-bridge.html#software",
+          "@type": "DefinedTerm",
+          "@id": "https://kmeans.ai/linguistic-bridge.html#protocol",
           "name": "Linguistic Bridge",
           "url": "https://kmeans.ai/linguistic-bridge.html",
-          "applicationCategory": "DeveloperApplication",
-          "operatingSystem": "Cloud, macOS, Windows, Linux",
-          "description": "A protocol that lets models from different providers share a conversation, question assumptions, and refine their answers together.",
-          "publisher": { "@id": "https://kmeans.ai/#organization" }
+          "description": "A protocol that lets models from different providers share a conversation, question assumptions, and refine their answers together."
         }
       ]
     }
@@ -90,10 +87,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@18,325&amp;display=swap"
     rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=type-1" />
+  <link rel="stylesheet" href="assets/css/site.css?v=print-2" />
   <link rel="stylesheet" href="assets/css/home.css?v=midnight-2027" />
   <link rel="stylesheet" href="assets/css/midnight.css?v=2027-1" />
-  <script defer src="assets/js/site-motion.js?v=layout-1"></script>
+  <script defer src="assets/js/site-motion.js?v=print-2"></script>
   <script defer src="assets/js/home-midnight.js?v=2027-1"></script>
 </head>
 
@@ -229,12 +226,13 @@
         </div>
         <div class="product-copy">
           <p>
-            Six desks fit on the floor plan. Can you still open the door? Ask one model to lay out the
-            desks, another to check the door clearance, and a third to make sure everyone can reach a seat.
+            Give an AI agent one model’s answer and ask it to draft a design brief for the airplane.
+            A priority the engineers never discussed could become a requirement.
           </p>
           <p>
-            Try it in your terminal with Maestro™. With the Parallax™ API, a design app could flag the desk
-            that blocks the door and suggest where to move it.
+            In Maestro™, you can ask the models to defend their choices to each other.
+            Through the Parallax™ API, the agent can ask them to weigh the tradeoffs
+            and flag the decisions the engineers still need to make.
           </p>
           <div class="suite-list" aria-label="Symphony products">
             <article class="suite-item suite-item-with-preview">
@@ -271,7 +269,7 @@
                       src="assets/images/maestro-light-preview.png"
                       width="640"
                       height="426"
-                      alt="Symphony Maestro™ terminal workspace showing multi-model reasoning output"
+                      alt=""
                       loading="lazy"
                       decoding="async"
                     />
@@ -285,9 +283,9 @@
                 <p class="suite-kicker">Cloud</p>
                 <h3>Symphony Parallax™</h3>
                 <p>
-                  Run Parallax™ in your own Azure environment. Choose how many models work on a problem and
-                  whether they debate it or answer independently. One model, the integrator, combines their
-                  findings or checks for agreement.
+                  Run Parallax™ in your own Azure environment. Choose two or more reasoning models
+                  to debate a proposal or answer independently. One integrator combines their findings
+                  or checks how many support the proposed answer.
                 </p>
                 <ul class="suite-feature-list" aria-label="Parallax™ capabilities">
                   <li>Sequential Bridge reasoning</li>
@@ -309,7 +307,7 @@
                       src="assets/images/parallax-preview.png"
                       width="640"
                       height="426"
-                      alt="Parallax™ product mark on a dark field"
+                      alt=""
                       loading="lazy"
                       decoding="async"
                     />

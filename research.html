@@ -36,11 +36,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Source+Serif+4:opsz,wght@18,325&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=type-1" />
-  <link rel="stylesheet" href="assets/css/pages.css?v=type-1" />
+  <link rel="stylesheet" href="assets/css/site.css?v=print-2" />
+  <link rel="stylesheet" href="assets/css/pages.css?v=workflow-2" />
   <link rel="stylesheet" href="assets/css/evidence.css?v=layout-1" />
-  <script defer src="assets/js/site-motion.js?v=layout-1"></script>
-  <script defer src="assets/js/evidence-pages.js?v=2"></script>
+  <script defer src="assets/js/site-motion.js?v=print-2"></script>
+  <script defer src="assets/js/evidence-pages.js?v=3"></script>
 </head>
 
 <body>
@@ -106,7 +106,38 @@
       </div>
     </section>
 
-    <section class="section wide-section evidence-section" id="alignment-evidence" aria-labelledby="alignment-evidence-title">
+    <section class="section split-section" aria-labelledby="infrastructure-research-title">
+      <div>
+        <p class="eyebrow">Evaluation Method</p>
+        <h2 id="infrastructure-research-title">When does the group do better?</h2>
+      </div>
+      <div class="text-stack">
+        <p>
+          Start with cases your team has graded. Compare Parallax™ with your best single model
+          and your current checks on the same cases. Which errors did the group catch? Which
+          did it repeat or introduce?
+        </p>
+        <p>
+          To compare two Parallax™ configurations, run the same text cases in Studio’s Evaluation Suite.
+          The Suite randomizes the order within each pair and can hide profile labels while reviewers
+          grade the answers. Testing a second configuration requires approval and adds model calls.
+        </p>
+        <p>
+          A system can look accurate if it skips the hardest questions. Count misses and false
+          alarms separately. Include runs that stopped, withheld an answer, or required human
+          review. Measure cost across the full set.
+        </p>
+        <p>
+          You can also compare recorded rounds offline to see where the discussion changed the answer. This
+          leaves live requests untouched.
+        </p>
+        <div class="section-actions">
+          <a class="text-link section-link" href="parallax.html#research-labs-title">Explore evaluation in Studio</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wide-section evidence-section" id="alignment-evidence" aria-labelledby="alignment-evidence-title" tabindex="-1">
       <div class="section-heading">
         <p class="eyebrow">Alignment And Security / Evidence Brief</p>
         <h2 id="alignment-evidence-title">What can oversight miss?</h2>
@@ -363,9 +394,8 @@
           <div>
             <h3>Confidence scoring</h3>
             <p>
-              Does a higher confidence score actually predict a better answer? We compare those
-              scores with human judgments. A score alone can’t tell you the probability that an
-              answer is correct.
+              When a model reports higher confidence, do human reviewers find fewer mistakes?
+              A confidence score on its own can’t tell you the probability that an answer is correct.
             </p>
           </div>
         </article>
@@ -388,36 +418,6 @@
           raises it to the final answer. Did the other models resolve it, or did it just disappear?
         </p>
         <a class="text-link section-link" href="linguistic-bridge.html">Explore Linguistic Bridge™</a>
-      </div>
-    </section>
-
-    <section class="section split-section" aria-labelledby="infrastructure-research-title">
-      <div>
-        <p class="eyebrow">Research To Infrastructure</p>
-        <h2 id="infrastructure-research-title">When does the group do better?</h2>
-      </div>
-      <div class="text-stack">
-        <p>
-          Start with cases your team has graded. Compare Parallax™ with your best single model on those same
-          cases. Count the mistakes the group caught, the ones it repeated, and the new ones it introduced.
-        </p>
-        <p>
-          To compare two Parallax™ configurations, run the same text cases in Studio’s Evaluation Suite.
-          The Suite randomizes the order within each pair and can hide the configuration names while
-          reviewers grade the final answers. Running the second configuration requires approval and can add cost.
-        </p>
-        <p>
-          A system can score well on the answers it returns while leaving difficult questions unanswered.
-          Count every case, including incorrect answers, requests for human review, withheld answers, and
-          stopped runs. Compare costs across the full set.
-        </p>
-        <p>
-          You can also compare recorded rounds offline to see where the discussion changed the answer. This
-          leaves live requests untouched.
-        </p>
-        <div class="section-actions">
-          <a class="text-link section-link" href="parallax.html#research-labs-title">Explore evaluation in Studio</a>
-        </div>
       </div>
     </section>
 

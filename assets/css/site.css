@@ -742,7 +742,8 @@ a {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
+/* A print preview can include sections that never entered the viewport. */
+@media print, (prefers-reduced-motion: reduce) {
   .motion-reveal,
   .motion-visual,
   .motion-stagger-item,
@@ -755,5 +756,36 @@ a {
 
   .text-link::after {
     transition: none;
+  }
+}
+
+@media print {
+  .site-header {
+    position: static;
+  }
+
+  .site-nav,
+  .skip-link {
+    display: none;
+  }
+
+  main > .section,
+  main > .hero,
+  main > .page-hero {
+    padding-block: 24px;
+    min-height: 0;
+  }
+
+  .split-section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  h1, h2, h3, h4, .eyebrow, .section-heading {
+    break-after: avoid;
+  }
+
+  .capability-item, .suite-item, figure, .section-heading, .site-footer {
+    break-inside: avoid;
   }
 }

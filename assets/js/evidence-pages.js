@@ -52,7 +52,8 @@
     const target = hashTarget();
     const page = pages.find((candidate) => candidate === target || candidate.contains(target));
     if (page || target === brief || !window.location.hash) {
-      showPage(page || pages[0], moveFocus && Boolean(target), target);
+      // Let the browser open the brief at its introduction, above the first dated group.
+      showPage(page || pages[0], moveFocus && Boolean(page), target);
     }
   };
 

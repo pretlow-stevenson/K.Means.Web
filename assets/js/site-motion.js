@@ -159,8 +159,16 @@
       return;
     }
 
+    // A saved copy must never capture an intermediate benchmark value.
+    let printing = false;
+    window.addEventListener('beforeprint', () => {
+      printing = true;
+      groups.forEach(showFinalValues);
+    });
+    window.addEventListener('afterprint', () => { printing = false; });
+
     const animateGroup = (group) => {
-      if (group.dataset.countUpComplete === 'true') {
+      if (printing || group.dataset.countUpComplete === 'true') {
         return;
       }
 
@@ -173,7 +181,8 @@
       const start = performance.now();
 
       const tick = (timestamp) => {
-        const progress = Math.min((timestamp - start) / duration, 1);
+        if (printing) return;
+        const progress = Math.max(0, Math.min((timestamp - start) / duration, 1));
         const easedProgress = 1 - Math.pow(1 - progress, 3);
 
         values.forEach((element) => {
